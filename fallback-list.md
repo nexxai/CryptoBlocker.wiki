@@ -1,5 +1,10 @@
 <pre>
 
+*.zouu
+*.KoRyA
+*.RYKCRYPT
+*.zoqw
+*.mao
 *.[*].Black
 *.PUTIN
 *.znto
