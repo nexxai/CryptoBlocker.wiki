@@ -1,5 +1,11 @@
 <pre>
-
+*.iswr
+*.znto
+*.znws
+*.znsm
+*.bpws
+*.pouu
+*.poqw
 *.zouu
 *.KoRyA
 *.RYKCRYPT
