@@ -1,4 +1,12 @@
 <pre>
+*.brg
+*.architek
+*.milovski-G-*
+*.cookies-F*
+*.devicZz
+*.consultransom
+*.carone
+*.FARGO3
 *.destr
 *.iswr
 *.znto
