@@ -1,4 +1,5 @@
 <pre>
+*.id-*.[*@qq.com].pdf
 *.mzop
 *.marnet2
 *.rdapdylvb
