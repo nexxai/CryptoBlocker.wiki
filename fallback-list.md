@@ -1,4 +1,6 @@
 <pre>
+*.royal_w
+*.canadian
 *.buddyransome
 *.v1cesO0ciety
 AllYFilesAE*
