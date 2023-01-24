@@ -1,4 +1,7 @@
 <pre>
+*.peter
+*.sa58
+*.filesencrypted
 *.MrWhite
 *.mztu
 *.r0n
