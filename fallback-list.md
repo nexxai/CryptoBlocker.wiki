@@ -1,4 +1,9 @@
 <pre>
+*.HONESTBITCOIN
+*.fora
+*.PORTHUB
+*.QUIETPLACE
+*.KASPERSKY
 *.KREMLIN
 *.peter
 *.sa58
