@@ -1,4 +1,6 @@
 <pre>
+*.sickfile
+*.bitenc
 *.HONESTBITCOIN
 *.fora
 *.PORTHUB
