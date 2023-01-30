@@ -1,4 +1,5 @@
 <pre>
+*.LRO
 *.Proxima
 *.winner
 *.bigspermhorseballs
