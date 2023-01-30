@@ -1,4 +1,9 @@
 <pre>
+*.bigspermhorseballs
+*.hicrypt
+*.unknown
+*.ZFX
+*.assm
 *.sickfile
 *.bitenc
 *.HONESTBITCOIN
