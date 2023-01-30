@@ -1,4 +1,5 @@
 <pre>
+*.winner
 *.bigspermhorseballs
 *.hicrypt
 *.unknown
