@@ -1,4 +1,11 @@
 <pre>
+*.masons
+*.mekwyk
+*.dgnlwjw
+*.honkai 
+*.onion700
+*.Erop
+*.Erqw
 *.LRO
 *.Proxima
 *.winner
