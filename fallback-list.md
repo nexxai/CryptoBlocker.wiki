@@ -1,4 +1,8 @@
 <pre>
+*.sunjn
+*.dodov2
+*.auto
+*.scytaleSECC*
 *.masons
 *.mekwyk
 *.dgnlwjw
