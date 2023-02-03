@@ -1,4 +1,5 @@
 <pre>
+*.rwg
 *.sunjn
 *.dodov2
 *.auto
