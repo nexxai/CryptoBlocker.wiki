@@ -12,7 +12,7 @@ andrianov.txt
 *.masons
 *.mekwyk
 *.dgnlwjw
-*.honkai 
+*.honkai
 *.onion700
 *.Erop
 *.Erqw
