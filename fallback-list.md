@@ -1,4 +1,9 @@
 <pre>
+_[ID-*_Mail-*].*
+ransom.htm*
+andrianov.txt
+*.1iyT6bav7VyWM5
+*.args
 *.rwg
 *.sunjn
 *.dodov2
