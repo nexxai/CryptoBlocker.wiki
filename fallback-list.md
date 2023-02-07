@@ -1,5 +1,5 @@
 <pre>
-_[ID-*_Mail-*].*
+*_[ID-*_Mail-*].*
 ransom.htm*
 andrianov.txt
 *.1iyT6bav7VyWM5
