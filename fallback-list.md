@@ -1,4 +1,20 @@
 <pre>
+How to Recovery.bat
+*.clown
+*.tuslamon
+*.AnGrYTuRkEy
+*.hhoo
+*.APT14CHIR
+pdb.txt
+*.pdb
+*.Darkbit
+RECOVERY_DARKBIT.txt
+*.hhee
+*.hhmm
+*.KTBR
+Garsomware.txt
+*.vvoo
+*.vvmm
 *_[ID-*_Mail-*].*
 ransom.htm*
 andrianov.txt
