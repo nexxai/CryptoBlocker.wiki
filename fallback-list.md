@@ -1,4 +1,8 @@
 <pre>
+*.saw
+*.iotr
+*.iowd
+*.ioqa
 andrianov.txt
 *.1iyT6bav7VyWM5
 *[id-*].[*@*.*].*
