@@ -1,4 +1,13 @@
 <pre>
++README-WARNING+.txt
+*.google
+*.snwkz
+*.stolen
+*.jron
+!!!READ_ME_MEDUSA!!!.txt
+*.zteqqd
+*.tils
+*.SHTORM
 *.saw
 *.iotr
 *.iowd
