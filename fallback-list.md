@@ -1,6 +1,6 @@
 <pre>
-*.qowd
 *.qoqa
+*.qowd
 *.PYAS
 *.K8L
 *.NEVADA
