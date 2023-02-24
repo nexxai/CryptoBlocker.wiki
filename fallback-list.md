@@ -1,4 +1,5 @@
 <pre>
+*.qowd
 *.qoqa
 *.PYAS
 *.K8L
