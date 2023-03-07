@@ -1,4 +1,7 @@
 <pre>
+*.zxc
+*.coaq
+*.cosw
 *.STARVSTHEFORCESOFEVIL
 *.cccusawasted*
 *.Carver
