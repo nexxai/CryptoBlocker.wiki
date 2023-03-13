@@ -22,6 +22,7 @@ PayMe0*.txt
 *.medusastealer
 medusa_stealer*
 *.RUSSIA
+*.RPC
 *.zxc
 *.coaq
 *.cosw
