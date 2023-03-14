@@ -1,4 +1,13 @@
 <pre>
+*.damarans
+*.darth
+*.shiverer
+*.Indianguy
+*.34V
+*.BACKJOHN
+*.nochi
+*.youhau
+*.carj
 *.j3rd
 *.craa
 *.qarj
