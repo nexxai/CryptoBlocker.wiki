@@ -1,4 +1,8 @@
 <pre>
+*.kmufesd
+*.basn
+*.Merlin
+*.usr
 *.damarans
 *.darth
 *.shiverer
