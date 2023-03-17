@@ -1,4 +1,6 @@
 <pre>
+*.dazx
+*.dapo
 *.kmufesd
 *.basn
 *.Merlin
