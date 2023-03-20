@@ -1,4 +1,6 @@
 <pre>
+*.exilenceTG
+*.darj
 *.dazx
 *.dapo
 *.kmufesd
