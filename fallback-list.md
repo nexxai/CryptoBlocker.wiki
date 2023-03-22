@@ -1,4 +1,7 @@
 <pre>
+*.Rans-A
+*.tywd
+*.tycx
 *.exilenceTG
 *.darj
 *.dazx
