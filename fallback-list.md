@@ -1,4 +1,6 @@
 <pre>
+*.typo
+*.tyos
 *.Rans-A
 *.tywd
 *.tycx
