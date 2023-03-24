@@ -1,4 +1,5 @@
 <pre>
+*.random_string@BLOCKED
 *.typo
 *.tyos
 *.Rans-A
