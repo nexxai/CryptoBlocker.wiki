@@ -1,4 +1,9 @@
 <pre>
+*.dark_power
+*.jyos
+*.jywd
+*.jypo
+*.Skynet
 *.*@BLOCKED
 *.typo
 *.tyos
