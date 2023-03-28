@@ -1,4 +1,5 @@
 <pre>
+*.sus
 *.dark_power
 *.jyos
 *.jywd
