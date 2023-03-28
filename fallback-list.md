@@ -1,4 +1,5 @@
 <pre>
+*.Hairysquid
 *.sus
 *.dark_power
 *.jyos
