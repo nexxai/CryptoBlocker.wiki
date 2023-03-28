@@ -3,7 +3,6 @@
 *.jyos
 *.jywd
 *.jypo
-*.Skynet
 *.*@BLOCKED
 *.typo
 *.tyos
