@@ -1,4 +1,5 @@
 <pre>
+money_message.log
 *.Cylance
 CYLANCE_README.txt
 *.wiki
