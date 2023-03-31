@@ -1,6 +1,7 @@
 <pre>
 *.D7k
 *.xxyyzzr
+*.rn
 *.jycx
 *.Hairysquid
 *.sus
