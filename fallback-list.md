@@ -1,4 +1,8 @@
 <pre>
+*.Cylance
+CYLANCE_README.txt
+*.wiki
+#FILE ENCRYPTED.txt
 *.D7k
 *.xxyyzzr
 *.rn
