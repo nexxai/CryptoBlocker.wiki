@@ -1,4 +1,7 @@
 <pre>
+*.D7k
+*.xxyyzzr
+*.jycx
 *.Hairysquid
 *.sus
 *.dark_power
