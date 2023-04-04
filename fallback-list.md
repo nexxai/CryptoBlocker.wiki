@@ -58,11 +58,8 @@ PayMe0*.txt
 *.complete
 *.btCry_zip
 *.carone
-*.consultransom
-*.devicZz
 *.acookies
 *.milovski*
-*.FARGO3
 *.mawahelper-*
 *.medusastealer
 medusa_stealer*
@@ -83,7 +80,6 @@ medusa_stealer*
 *.qotr
 *.lilmoon
 RECOVER-FILES-726.html
-*.726
 Bacabangtxt
 *.skull
 *.qoqa
@@ -217,7 +213,6 @@ AllYFilesAE*
 *.STEEL
 *.ENCODED
 *.GOGO
-*.725
 covid29-is-here.txt
 *.FinD0m
 *.secured
@@ -237,10 +232,8 @@ covid29-is-here.txt
 *.FARGO3
 *.destr
 *.iswr
-*.znto
 *.znws
 *.znsm
-*.bpws
 *.pouu
 *.poqw
 *.zouu
@@ -287,7 +280,6 @@ covid29-is-here.txt
 *.xllm
 *.HENTAI
 *.btnw
-*.btos
 *.bttu
 *.ViceSociety
 *.LOCK3D*
@@ -2413,7 +2405,6 @@ Ransom*Software*.exe
 .googl
 *.59d49
 *.Horriblemorning
-*.support@anonymous-service.cc.ppdddp\nUnusual
 *.SaveTheQueenING
 *.[ponce.lorena@aol.com]
 *.*.[prndssdnrp@mail.fr].deuce
