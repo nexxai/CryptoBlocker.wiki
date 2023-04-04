@@ -1,4 +1,5 @@
 <pre>
+*.blackbytent
 *.nitz
 *.kigatsu
 *.nifr
