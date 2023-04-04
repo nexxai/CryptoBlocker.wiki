@@ -1,4 +1,5 @@
 <pre>
+*.Cooper
 *.blackbytent
 *.nitz
 *.kigatsu
