@@ -1,4 +1,5 @@
 <pre>
+*.VapeV7
 *.Cooper
 *.blackbytent
 *.nitz
