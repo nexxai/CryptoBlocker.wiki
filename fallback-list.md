@@ -1,4 +1,5 @@
 <pre>
+*.boty
 *.boza
 *.vector_
 *.skylock
