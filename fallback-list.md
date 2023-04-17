@@ -1,4 +1,5 @@
 <pre>
+*.coty
 *.coza
 *.Recov
 *.kafan
