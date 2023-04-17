@@ -1,7 +1,6 @@
 <pre>
 *.coza
 *.Recov
-*.SDK
 *.kafan
 *.crik
 *.boty
