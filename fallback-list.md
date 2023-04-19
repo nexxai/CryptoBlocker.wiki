@@ -1,4 +1,12 @@
 <pre>
+*.m9SRob
+*.gold
+*.tangem
+*.skynetlock
+*.kmbgdftfgdlf
+*.crlk
+*.pwpdvl
+*.ul8dlsj86v
 *.coty
 *.coza
 *.Recov
