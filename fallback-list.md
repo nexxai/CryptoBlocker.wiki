@@ -1,4 +1,5 @@
 <pre>
+*.attackuk
 *.m9SRob
 *.gold
 *.tangem
