@@ -1,4 +1,6 @@
 <pre>
+*.VoNiX
+*.rea
 *.attackuk
 *.m9SRob
 *.gold
