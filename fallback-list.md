@@ -1,4 +1,5 @@
 <pre>
+*.devinn
 *.attack7
 *.foty
 *.foza
