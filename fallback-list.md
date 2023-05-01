@@ -1,4 +1,6 @@
 <pre>
+*.sato
+*.saba
 *.fofd
 *.devinn
 *.attack7
