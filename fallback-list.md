@@ -1,6 +1,6 @@
 <pre>
-*.h3r*
-*.BOOM*
+*=.encrypted
+*.h3r
 *.CrypBits256PT2
 *.crYptA3
 *.sato
