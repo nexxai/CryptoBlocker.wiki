@@ -1,4 +1,8 @@
 <pre>
+*.h3r*
+*.BOOM*
+*.CrypBits256PT2
+*.crYptA3
 *.sato
 *.saba
 *.fofd
