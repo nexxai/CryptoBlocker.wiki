@@ -1,5 +1,9 @@
 <pre>
-*=.encrypted
+*.attacksystem
+*.zhong
+*.Vypt
+*.rec_rans
+*.encrypted
 *.h3r
 *.CrypBits256PT2
 *.crYptA3
