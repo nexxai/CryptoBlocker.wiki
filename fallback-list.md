@@ -1,4 +1,6 @@
 <pre>
+*.blacksuit
+*.GAZPROM
 *.btc-Apt2
 *.attacksystem
 *.zhong
