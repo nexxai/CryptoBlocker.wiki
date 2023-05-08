@@ -1,4 +1,7 @@
 <pre>
+*.Antoni
+*.qopz
+*.qore
 *.blacksuit
 *.GAZPROM
 *.btc-Apt2
