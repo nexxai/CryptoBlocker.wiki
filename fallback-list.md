@@ -1,4 +1,5 @@
 <pre>
+*.gash
 *.CTS*
 *.Suffering
 *.Solix
