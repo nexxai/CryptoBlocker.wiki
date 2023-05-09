@@ -1,5 +1,5 @@
 <pre>
-*..CTS*
+*.CTS*
 *.Suffering
 *.Solix
 *.newlocker
