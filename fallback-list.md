@@ -1,4 +1,5 @@
 <pre>
+*.gatz
 *.zipp3rs
 *.SIGSCH
 *.gash
