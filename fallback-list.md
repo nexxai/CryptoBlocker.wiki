@@ -1,4 +1,6 @@
 <pre>
+*.zipp3rs
+*.SIGSCH
 *.gash
 *.CTS*
 *.Suffering
