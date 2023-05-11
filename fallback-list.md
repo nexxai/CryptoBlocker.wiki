@@ -1,4 +1,5 @@
 <pre>
+*.GoldenWolf42
 *.gatz
 *.zipp3rs
 *.SIGSCH
