@@ -1,4 +1,5 @@
 <pre>
+*.poop69*
 *.id[*].[*].WIN
 *.GoldenWolf42
 *.gatz
