@@ -1,5 +1,5 @@
 <pre>
-*.poop69*
+*.poop69news@gmail.com
 *.id[*].[*].WIN
 *.GoldenWolf42
 *.gatz
