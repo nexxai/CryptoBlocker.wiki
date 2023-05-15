@@ -1,4 +1,9 @@
 <pre>
+*.xash
+*.blackrock
+*.sMilE
+*.cyb
+*.ADMON
 *.poop69news@gmail.com
 *.id[*].[*].WIN
 *.GoldenWolf42
