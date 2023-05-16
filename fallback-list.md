@@ -1,4 +1,5 @@
 <pre>
+*.xatz
 *.xash
 *.blackrock
 *.sMilE
