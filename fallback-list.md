@@ -1,4 +1,7 @@
 <pre>
+*.adfuhbazi
+*.xaro
+*.olsavelock31
 *.xatz
 *.xash
 *.blackrock
