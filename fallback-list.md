@@ -1,4 +1,5 @@
 <pre>
+*.Alphaware
 *.adfuhbazi
 *.xaro
 *.olsavelock31
