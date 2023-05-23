@@ -1,4 +1,7 @@
 <pre>
+*.itlock*
+*.olsavelock*
+*.GAGUP
 *.gaze
 *.gatq
 *.gapo
