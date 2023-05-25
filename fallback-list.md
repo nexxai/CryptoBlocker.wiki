@@ -1,4 +1,5 @@
 <pre>
+*.vatq
 *.vapo
 *.vaze
 *.itlock*
