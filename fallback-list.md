@@ -1,4 +1,6 @@
 <pre>
+*.vapo
+*.vaze
 *.itlock*
 *.olsavelock*
 *.GAGUP
