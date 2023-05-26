@@ -1,4 +1,6 @@
 <pre>
+*.FAST
+*.EXISC
 *.vatq
 *.vapo
 *.vaze
