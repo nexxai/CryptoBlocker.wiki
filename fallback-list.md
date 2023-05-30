@@ -1,4 +1,8 @@
 <pre>
+*.werz
+*.weon
+*.xCor
+*.tiywepxb
 *.EXISC
 *.vatq
 *.vapo
