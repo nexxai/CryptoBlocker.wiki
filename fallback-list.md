@@ -1,4 +1,5 @@
 <pre>
+*.weqp
 *.werz
 *.weon
 *.xCor
