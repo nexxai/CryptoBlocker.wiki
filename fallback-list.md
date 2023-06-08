@@ -1,4 +1,5 @@
 <pre>
+*.mono
 *.NBR
 *.nerz
 *.neon
