@@ -1,9 +1,10 @@
 <pre>
+*.busavelock*
 *.ahui
 *.ahgr
 *.ahtw
 *.minime
-*.TMRCRYPTOR
+*.TMRCRYPT0R
 *.mono
 *.NBR
 *.nerz
