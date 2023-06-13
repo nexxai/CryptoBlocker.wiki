@@ -1,4 +1,5 @@
 <pre>
+*.XXXXXX
 *.busavelock*
 *.ahui
 *.ahgr
