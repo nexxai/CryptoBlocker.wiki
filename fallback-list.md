@@ -1,5 +1,4 @@
 <pre>
-*.babyduck
 *.qxtfkslrf
 *.LMAO
 *.XXXXXX
