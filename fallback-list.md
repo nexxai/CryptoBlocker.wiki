@@ -1,4 +1,7 @@
 <pre>
+*.DcRat
+*.bhtw
+*.bhui
 *.qxtfkslrf
 *.LMAO
 *.XXXXXX
