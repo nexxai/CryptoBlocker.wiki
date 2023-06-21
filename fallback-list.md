@@ -1,4 +1,5 @@
 <pre>
+*.jcrypt
 *.bhgr
 *.DcRat
 *.bhtw
