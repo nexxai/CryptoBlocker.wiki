@@ -1,4 +1,5 @@
 <pre>
+*.bhgr
 *.DcRat
 *.bhtw
 *.bhui
