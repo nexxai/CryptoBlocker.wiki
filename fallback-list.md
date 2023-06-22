@@ -1,4 +1,7 @@
 <pre>
+*.blueeagle
+*.SaherBlueEagle
+*.MaxSteelSaherBlueEagle
 *.bhgr
 *.DcRat
 *.bhtw
