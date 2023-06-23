@@ -1,4 +1,5 @@
 <pre>
+*.lazareus
 *.cyborg*
 *.blueeagle
 *.SaherBlueEagle
