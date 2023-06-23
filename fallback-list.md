@@ -1,4 +1,5 @@
 <pre>
+*.cyborg*
 *.blueeagle
 *.SaherBlueEagle
 *.MaxSteelSaherBlueEagle
