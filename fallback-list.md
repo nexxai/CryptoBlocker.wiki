@@ -1,9 +1,15 @@
 <pre>
+*.tghz
+*.tgpo
+*.tgvv
+*.WAGNER
+*.TUGA
 *.lazareus
 *.cyborg*
 *.blueeagle
 *.SaherBlueEagle
 *.MaxSteelSaherBlueEagle
+*.jcrypt
 *.bhgr
 *.DcRat
 *.bhtw
