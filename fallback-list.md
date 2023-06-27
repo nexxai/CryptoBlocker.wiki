@@ -1,6 +1,5 @@
 <pre>
 *.malloxx
-*.mallox
 *.maloxx
 *.malox
 *.keygroup*
