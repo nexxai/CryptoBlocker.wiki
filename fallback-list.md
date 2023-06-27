@@ -2,7 +2,7 @@
 *.malloxx
 *.mallox
 *.maloxx
-*.malox*
+*.malox
 *.keygroup*
 *.marlock*
 *.down_with_usa
