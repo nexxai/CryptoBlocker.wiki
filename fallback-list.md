@@ -1,4 +1,5 @@
 <pre>
+*.marlock*
 *.down_with_usa
 Read@My.txt
 *.8Base
