@@ -1,4 +1,8 @@
 <pre>
+*.malloxx
+*.mallox
+*.maloxx
+*.malox*
 *.keygroup*
 *.marlock*
 *.down_with_usa
