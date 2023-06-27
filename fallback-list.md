@@ -1,4 +1,7 @@
 <pre>
+*.8Base
+*eightbase*
+*.anti-us
 *.tghz
 *.tgpo
 *.tgvv
