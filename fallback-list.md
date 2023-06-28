@@ -1,4 +1,5 @@
 <pre>
+*.havoc
 *.malloxx
 *.maloxx
 *.malox
