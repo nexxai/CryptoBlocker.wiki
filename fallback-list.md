@@ -1,4 +1,8 @@
 <pre>
+*.resq100
+*.timecrystal*
+*.DARKKUR*
+*.DarkCrypt
 *.havoc
 *.malloxx
 *.maloxx
