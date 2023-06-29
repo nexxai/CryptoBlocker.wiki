@@ -1,4 +1,8 @@
 <pre>
+*.XVGV
+*.ljubi
+*.blastoise
+*.doydo
 *.resq100
 *.timecrystal*
 *.DARKKUR*
