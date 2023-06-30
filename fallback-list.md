@@ -1,4 +1,10 @@
 <pre>
+*.agvv
+*.aghz
+*.agpo
+*.BISAMWARE
+*.rhysida
+*.1352FF327
 *.XVGV
 *.ljubi
 *.blastoise
