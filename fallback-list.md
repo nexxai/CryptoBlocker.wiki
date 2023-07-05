@@ -1,4 +1,5 @@
 <pre>
+*.protect*
 *.FACKOFF!
 *.agvv
 *.aghz
