@@ -1,4 +1,7 @@
 <pre>
+*.hgjzitlxe
+*.wazp
+*.wayn
 *.protect*
 *.FACKOFF!
 *.agvv
