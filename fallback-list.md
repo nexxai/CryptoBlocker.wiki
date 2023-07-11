@@ -1,4 +1,5 @@
 <pre>
+*.rajah
 *.gazp
 *.gayn
 *.tcvjuo
