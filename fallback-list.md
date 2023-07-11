@@ -1,4 +1,6 @@
 <pre>
+*.gazp
+*.gayn
 *.tcvjuo
 *.hgjzitlxe
 *.wazp
