@@ -1,6 +1,5 @@
 <pre>
-*.Lucky
-*.available_for_trial
+available_for_trial.*
 *.hackedbySnea575
 *.gaqq
 *.waqq
