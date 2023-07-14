@@ -1,4 +1,5 @@
 <pre>
+*.NURRI
 available_for_trial.*
 *.hackedbySnea575
 *.gaqq
