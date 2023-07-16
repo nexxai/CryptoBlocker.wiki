@@ -1,4 +1,10 @@
 <pre>
+*.miza
+*.miqe
+*.mitu
+*.Id(*)email(*).REAL
+*.0kK3
+*.RSFDD
 *.NURRI
 available_for_trial.*
 *.hackedbySnea575
