@@ -1,4 +1,6 @@
 <pre>
+*.PrO
+*.OGUtdoNRE
 *.miza
 *.miqe
 *.mitu
