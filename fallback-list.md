@@ -1,4 +1,5 @@
 <pre>
+*.[[*]].[[*]].sophos
 *.mynvhefutrx
 *.raasv2
 #*instructions-*#.*
