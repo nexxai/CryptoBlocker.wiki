@@ -1,4 +1,5 @@
 <pre>
+*_SSEAR
 *.[[*]].[[*@*]].sophos
 *.mynvhefutrx
 *.raasv2
