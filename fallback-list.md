@@ -1,4 +1,5 @@
 <pre>
+*.wspn
 *.wsaz
 *.wsuu
 *.architects
