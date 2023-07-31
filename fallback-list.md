@@ -1,4 +1,7 @@
 <pre>
+*.popn
+*.poaz
+*.pouu
 *.Z0V
 *.wspn
 *.wsaz
