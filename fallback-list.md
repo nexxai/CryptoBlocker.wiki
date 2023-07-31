@@ -1,4 +1,5 @@
 <pre>
+*.Z0V
 *.wspn
 *.wsaz
 *.wsuu
