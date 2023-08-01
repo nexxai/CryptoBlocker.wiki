@@ -1,4 +1,5 @@
 <pre>
+*.rtg
 *.popn
 *.poaz
 *.Z0V
