@@ -1,4 +1,5 @@
 <pre>
+*.krize
 *.show
 *.dataland
 *.HONEYHORSELIKESMONEY
