@@ -1,4 +1,7 @@
 <pre>
+*.show
+*.dataland
+*.HONEYHORSELIKESMONEY
 *.rtg
 *.popn
 *.poaz
