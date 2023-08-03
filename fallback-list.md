@@ -1,7 +1,6 @@
 <pre>
 *.lockedbycrybaby
 *.monochromebear
-*.G-STARS
 *.krize
 *.show
 *.dataland
