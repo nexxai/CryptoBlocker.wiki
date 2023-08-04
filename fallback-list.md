@@ -1,4 +1,5 @@
 <pre>
+*.yyza
 *.lockedbycrybaby
 *.monochromebear
 *.krize
