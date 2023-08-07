@@ -1,4 +1,6 @@
 <pre>
+*.id-*.[*].GPT
+*.monochrome
 *.yytw
 *.yyza
 *.lockedbycrybaby
