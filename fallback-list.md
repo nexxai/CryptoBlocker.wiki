@@ -1,4 +1,8 @@
 <pre>
+*.bspojzo
+*.pzcqyq
+*.PrOToN
+*.Wagner2.0
 *.id-*.[*].GPT
 *.monochrome
 *.yytw
