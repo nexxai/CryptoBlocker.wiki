@@ -1,4 +1,6 @@
 <pre>
+*.SYTCO
+*.PUUUK
 *.crypterdodo
 *.harward
 *.bspojzo
