@@ -1,4 +1,6 @@
 <pre>
+*.crypterdodo
+*.harward
 *.bspojzo
 *.pzcqyq
 *.PrOToN
@@ -5628,6 +5630,4 @@ _ryp
 *.blocatto
 *.8lock8
 *.777
-
-
 </pre>
