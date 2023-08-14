@@ -1,4 +1,6 @@
 <pre>
+*.tasa
+*.taoy
 *.SYTCO
 *.PUUUK
 *.crypterdodo
