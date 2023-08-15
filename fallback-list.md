@@ -1,4 +1,6 @@
 <pre>
+*.taqw
+*.allahuakbar
 *.tasa
 *.taoy
 *.SYTCO
