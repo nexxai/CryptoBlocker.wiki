@@ -1,4 +1,5 @@
 <pre>
+*.*.inc
 *.ice
 *.knight_l
 *.alock
