@@ -1,4 +1,8 @@
 <pre>
+*.ice
+*.INC
+*.knight_l
+*.alock
 *.taqw
 *.allahuakbar
 *.tasa
