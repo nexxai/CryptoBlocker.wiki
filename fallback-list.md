@@ -1,4 +1,6 @@
 <pre>
+[*@*.*][*]*.*.DATA
+*.Rainman
 *.Retch
 *.*.inc
 *.ice
