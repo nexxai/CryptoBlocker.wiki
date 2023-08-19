@@ -1,4 +1,7 @@
 <pre>
+*.jasa
+*.jaqw
+*.jaoy
 [*@*.*][*]*.*.DATA
 *.Rainman
 *.Retch
