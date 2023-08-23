@@ -1,4 +1,7 @@
 <pre>
+*.wzsa
+*.wzoy
+*.wzqw
 *.jasa
 *.jaqw
 *.jaoy
