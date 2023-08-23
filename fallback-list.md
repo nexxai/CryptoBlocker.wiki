@@ -1,4 +1,5 @@
 <pre>
+*.wztt
 *.wzsa
 *.wzoy
 *.wzqw
