@@ -1,4 +1,5 @@
 <pre>
+*.FreeWorldEncryption
 *.id[*].[*].top
 *.lAeSUZDqb
 lAeSUZDqb.README.txt
