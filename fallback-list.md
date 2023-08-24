@@ -1,4 +1,5 @@
 <pre>
+*.wzoq
 *.FreeWorldEncryption
 *.id[*].[*].top
 *.lAeSUZDqb
