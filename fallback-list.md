@@ -1,4 +1,7 @@
 <pre>
+*.id[*].[*].top
+*.lAeSUZDqb
+lAeSUZDqb.README.txt
 *.wztt
 *.wzsa
 *.wzoy
