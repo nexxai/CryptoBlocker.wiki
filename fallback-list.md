@@ -1,4 +1,5 @@
 <pre>
+*.wzer
 *.id[*].[*@*].com
 *.wzoq
 *.FreeWorldEncryption
