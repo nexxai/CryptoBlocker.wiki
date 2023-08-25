@@ -1,4 +1,5 @@
 <pre>
+*.id[*].[*@*].com
 *.wzoq
 *.FreeWorldEncryption
 *.id[*].[*].top
