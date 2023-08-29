@@ -1,4 +1,8 @@
 <pre>
+*.nzoq
+*.nzer
+*.nzqw
+*.nztt
 *.lomer
 *.crYptA
 *.kmrox
