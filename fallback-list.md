@@ -1,4 +1,7 @@
 <pre>
+*.errorwindows
+*.steloj
+*.kuiper
 *.nzoq
 *.nzer
 *.nzqw
