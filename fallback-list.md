@@ -1,4 +1,5 @@
 <pre>
+*.Retch
 *.nzoq
 *.nzer
 *.nzqw
