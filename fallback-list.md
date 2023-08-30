@@ -1,4 +1,5 @@
 <pre>
+*.deadnet*
 *.teza
 *.errorwindows
 *.steloj
