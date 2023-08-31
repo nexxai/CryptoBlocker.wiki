@@ -1,4 +1,5 @@
 <pre>
+*.CYCLOPS
 *.deadnet*
 *.teza
 *.errorwindows
