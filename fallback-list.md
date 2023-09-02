@@ -1,4 +1,6 @@
 <pre>
+*.rzml
+*.rzkd
 *.CYCLOPS
 *.deadnet*
 *.teza
