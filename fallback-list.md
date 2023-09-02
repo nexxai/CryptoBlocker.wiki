@@ -1,4 +1,5 @@
 <pre>
+*.rzfu
 *.rzml
 *.rzkd
 *.CYCLOPS
