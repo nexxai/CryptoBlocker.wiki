@@ -1,4 +1,8 @@
 <pre>
+*.hgew
+*.hgfu
+*.hgml
+*.hgkd
 *.alvaro
 *.Grounding Conductor.zip
 *.s4b
