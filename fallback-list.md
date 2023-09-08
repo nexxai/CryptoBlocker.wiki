@@ -1,4 +1,8 @@
 <pre>
+*.PISCOSTRUI
+*.an8uxv2w
+*.vqu73pg24d
+*.05ru26hw
 *.hgew
 *.hgfu
 *.hgml
