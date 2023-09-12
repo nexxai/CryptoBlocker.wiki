@@ -1,4 +1,5 @@
 <pre>
+*.anontsugumi
 *.6y8dghklp
 *.PISCOSTRUI
 *.an8uxv2w
