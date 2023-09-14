@@ -1,4 +1,8 @@
 <pre>
+*.ZeroCool
+*.lqepjhgjczo
+*.ViyAJQnRd
+*.threeamtime
 *.ooza
 *.oopl
 *.anontsugumi
