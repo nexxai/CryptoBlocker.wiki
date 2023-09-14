@@ -1,4 +1,5 @@
 <pre>
+*.oohu
 *.ZeroCool
 *.lqepjhgjczo
 *.ViyAJQnRd
