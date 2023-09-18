@@ -1,4 +1,10 @@
 <pre>
+*.lqepjhgjczo
+*.fopra
+*.elibe
+*.wwty
+*.wwpl
+*.wwza
 *.oohu
 *.ZeroCool
 *.lqepjhgjczo
