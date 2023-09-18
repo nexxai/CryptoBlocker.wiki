@@ -1,4 +1,7 @@
 <pre>
+*.nnll
+*.nnyy
+*.nnww
 *.lqepjhgjczo
 *.fopra
 *.elibe
