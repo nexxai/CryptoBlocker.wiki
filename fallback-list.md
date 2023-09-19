@@ -1,4 +1,6 @@
 <pre>
+*.ooty
+*.spotifyxbiden
 *.B-Panther
 *.wwhu
 *.nnll
