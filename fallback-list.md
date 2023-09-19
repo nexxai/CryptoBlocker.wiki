@@ -1,4 +1,6 @@
 <pre>
+*.B-Panther
+*.wwhu
 *.nnll
 *.nnyy
 *.nnww
