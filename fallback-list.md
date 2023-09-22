@@ -1,4 +1,7 @@
 <pre>
+*CiphBit*
+*[ID=*]-[E-Mail=*]*
+*.eldritch
 *.ooty
 *.spotifyxbiden
 *.B-Panther
