@@ -1,4 +1,7 @@
 <pre>
+*.azop
+*.azqt
+*.azhi
 *CiphBit*
 *[ID=*]-[E-Mail=*]*
 *.eldritch
