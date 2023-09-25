@@ -1,4 +1,5 @@
 <pre>
+*.NoBit
 *.Daysv3
 *.azop
 *.azqt
