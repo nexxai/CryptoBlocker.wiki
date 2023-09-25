@@ -1,4 +1,5 @@
 <pre>
+*.Daysv3
 *.azop
 *.azqt
 *.azhi
