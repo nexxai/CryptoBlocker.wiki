@@ -1,4 +1,6 @@
 <pre>
+*.losttrustencoded
+*.NIGHT_CROW
 *.NoBit
 *.Daysv3
 *.azop
