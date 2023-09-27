@@ -1,6 +1,6 @@
 <pre>
+*.mzre
 *.gpay
-*.mzop (duplicate)
 *.Got
 *.Dook
 *.mzhi
