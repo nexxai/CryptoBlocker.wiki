@@ -1,4 +1,5 @@
 <pre>
+*.gpay
 *.mzop
 *.Got
 *.Dook
