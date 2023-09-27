@@ -1,4 +1,8 @@
 <pre>
+*.Got
+*.Dook
+*.mzhi
+*.mzqt
 *.losttrustencoded
 *.NIGHT_CROW
 *.NoBit
