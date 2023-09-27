@@ -1,4 +1,5 @@
 <pre>
+*.mzop
 *.Got
 *.Dook
 *.mzhi
