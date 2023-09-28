@@ -1,4 +1,6 @@
 <pre>
+*.hacking
+*.meduza*
 *.mzre
 *.gpay
 *.Got
