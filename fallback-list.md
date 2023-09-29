@@ -1,4 +1,5 @@
 <pre>
+*.ELCTRONIC
 *.readtext*
 *.hacking
 *.meduza*
