@@ -1,5 +1,4 @@
 <pre>
-*.aes
 *.ELCTRONIC
 *.readtext*
 *.hacking
