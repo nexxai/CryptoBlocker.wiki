@@ -1,4 +1,6 @@
 <pre>
+*.ttza
+*.ttap
 *.byee
 *.ttwq
 *.ttrd
