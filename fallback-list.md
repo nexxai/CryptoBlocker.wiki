@@ -1,4 +1,5 @@
 <pre>
+*.savelock*
 *.ttza
 *.ttap
 *.byee
