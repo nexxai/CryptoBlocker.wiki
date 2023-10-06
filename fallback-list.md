@@ -1,4 +1,7 @@
 <pre>
+*.coronolock
+*.peekaboo
+*.hyj
 *.savelock*
 *.ttza
 *.ttap
