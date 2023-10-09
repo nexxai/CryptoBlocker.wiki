@@ -1,4 +1,8 @@
 <pre>
+*.mlap
+*.mlza
+*.mlwq
+*.mlrd
 *.coronolock
 *.peekaboo
 *.hyj
