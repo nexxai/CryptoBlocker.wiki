@@ -1,4 +1,6 @@
 <pre>
+*.locknet
+*.hazard*
 *.mlap
 *.mlza
 *.mlwq
