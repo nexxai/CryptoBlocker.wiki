@@ -1,4 +1,8 @@
 <pre>
+*.MesaCorp
+*.crypto*
+*.pthh
+*.ptqw
 *.locknet
 *.hazard*
 *.mlap
