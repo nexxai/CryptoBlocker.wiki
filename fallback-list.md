@@ -1,4 +1,7 @@
 <pre>
+*.keylock
+*.hjutm
+*.prtz
 *.MesaCorp
 *.crypto*
 *.pthh
