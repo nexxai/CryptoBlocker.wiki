@@ -1,4 +1,7 @@
 <pre>
+*.itqw
+*.itrz
+*.ithh
 *.powerranges
 *.Slide
 *.ptrz
