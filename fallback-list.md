@@ -1,4 +1,6 @@
 <pre>
+*.powerranges
+*.Slide
 *.ptrz
 *.[*@*].2023
 *.XRET
