@@ -1,4 +1,5 @@
 <pre>
+*.halo
 *.itqw
 *.itrz
 *.ithh
