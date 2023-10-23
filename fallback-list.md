@@ -1,4 +1,6 @@
 <pre>
+*.mallab
+*.Lambda
 *.recoverygr
 *.halo
 *.itqw
