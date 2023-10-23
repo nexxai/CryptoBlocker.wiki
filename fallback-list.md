@@ -1,4 +1,5 @@
 <pre>
+*.recoverygr
 *.halo
 *.itqw
 *.itrz
