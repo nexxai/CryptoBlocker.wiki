@@ -1,4 +1,7 @@
 <pre>
+*.yzaq
+*.yzoo
+*.yzqe
 *.Ran
 *.whole
 *.ppvw
