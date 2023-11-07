@@ -1,4 +1,9 @@
 <pre>
+*.deepindeep
+*.34678
+*.GoTiS
+*.zombi2
+*.read*
 *.yzaq
 *.yzoo
 *.yzqe
