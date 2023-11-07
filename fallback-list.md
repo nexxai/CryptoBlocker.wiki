@@ -1,4 +1,5 @@
 <pre>
+*.vices0ciety
 *.deepindeep
 *.34678
 *.GoTiS
