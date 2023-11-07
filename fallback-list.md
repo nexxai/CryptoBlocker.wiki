@@ -1,4 +1,6 @@
 <pre>
+*.FUETE
+*.RCHAT
 *.vices0ciety
 *.deepindeep
 *.34678
