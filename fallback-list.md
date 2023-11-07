@@ -1,4 +1,6 @@
 <pre>
+*.jzeq
+*.jzie
 *.FUETE
 *.RCHAT
 *.vices0ciety
