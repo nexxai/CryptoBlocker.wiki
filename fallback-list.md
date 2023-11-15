@@ -1,4 +1,5 @@
 <pre>
+*.eqza
 *.shanova
 message_from_mesa.*
 *.MesaEncrypt
