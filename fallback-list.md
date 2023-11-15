@@ -1,4 +1,5 @@
 <pre>
+*.shanova
 message_from_mesa.*
 *.MesaEncrypt
 *.Pig865qq
