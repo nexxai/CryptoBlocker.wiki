@@ -1,4 +1,5 @@
 <pre>
+*.eqew
 *.eqza
 *.shanova
 message_from_mesa.*
