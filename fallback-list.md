@@ -1,4 +1,7 @@
 <pre>
+*.DangerSiker
+*.VXUG
+*.iicc
 *.eqew
 *.eqza
 *.shanova
