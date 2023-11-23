@@ -1,4 +1,5 @@
 <pre>
+*.gyza
 *.gyew
 *.gycc
 *.messec
