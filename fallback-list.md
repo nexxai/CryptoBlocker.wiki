@@ -1,4 +1,7 @@
 <pre>
+*.gyew
+*.gycc
+*.messec
 *.DangerSiker
 *.VXUG
 *.iicc
