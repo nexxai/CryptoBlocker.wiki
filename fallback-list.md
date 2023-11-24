@@ -1,4 +1,5 @@
 <pre>
+*.blo
 *.gyza
 *.gyew
 *.gycc
