@@ -1,4 +1,5 @@
 <pre>
+*.help_restoremydata
 *.blo
 *.gyza
 *.gyew
