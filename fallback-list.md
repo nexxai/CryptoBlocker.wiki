@@ -1,4 +1,5 @@
 <pre>
+*.MuskOff
 *.help_restoremydata
 *.blo
 *.gyza
