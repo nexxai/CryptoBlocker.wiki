@@ -1,4 +1,5 @@
 <pre>
+*.jawr
 *.MuskOff
 *.help_restoremydata
 *.blo
