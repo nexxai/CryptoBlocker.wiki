@@ -1,4 +1,5 @@
 <pre>
+*.jazi
 *.jawr
 *.MuskOff
 *.help_restoremydata
