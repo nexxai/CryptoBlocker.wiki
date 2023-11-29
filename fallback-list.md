@@ -1,4 +1,5 @@
 <pre>
+*.LEAKDB
 *.jazi
 *.jawr
 *.MuskOff
