@@ -1,4 +1,6 @@
 <pre>
+*.doctorhelp
+*.intel
 *.LEAKDB
 *.jazi
 *.jawr
