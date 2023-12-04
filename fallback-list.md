@@ -1,4 +1,7 @@
 <pre>
+*.BlackLegion
+*.cahbtMhMa
+*.MoHsVxKYI
 *.RAWLD
 *.xro*
 *.eply
