@@ -1,4 +1,7 @@
 <pre>
+*.RAWLD
+*.xro*
+*.eply
 *.doctorhelp
 *.intel
 *.LEAKDB
