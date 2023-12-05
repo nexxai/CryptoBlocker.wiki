@@ -1,4 +1,6 @@
 <pre>
+*.nbzi
+*.nbwr
 *.BlackLegion
 *.cahbtMhMa
 *.MoHsVxKYI
