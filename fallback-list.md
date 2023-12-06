@@ -1,4 +1,5 @@
 <pre>
+*.GrafGrafel
 *.nbzi
 *.nbwr
 *.BlackLegion
