@@ -1,4 +1,5 @@
 <pre>
+*.hhuy
 *.GrafGrafel
 *.nbzi
 *.nbwr
