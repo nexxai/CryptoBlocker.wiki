@@ -1,4 +1,5 @@
 <pre>
+*.hhaz
 *.hhuy
 *.GrafGrafel
 *.nbzi
