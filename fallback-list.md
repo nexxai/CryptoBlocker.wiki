@@ -1,4 +1,6 @@
 <pre>
+*.bulock*
+*.rXT0T5
 *.hhaz
 *.hhuy
 *.GrafGrafel
