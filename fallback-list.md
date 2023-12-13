@@ -1,4 +1,6 @@
 <pre>
+*.dati*
+*.frogo
 *.bulock*
 *.rXT0T5
 *.hhaz
