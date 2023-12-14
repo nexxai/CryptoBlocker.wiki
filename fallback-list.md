@@ -1,4 +1,6 @@
 <pre>
+*.ljaz
+*.ljuy
 *.dati*
 *.frogo
 *.bulock*
