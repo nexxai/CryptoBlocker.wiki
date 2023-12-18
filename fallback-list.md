@@ -1,4 +1,5 @@
 <pre>
+*.C0br4
 *.Anilorak*
 *.0nk1udlu
 *.TeaMp0ison
