@@ -1,4 +1,8 @@
 <pre>
+*.TeaMp0ison
+*.PANIN
+*.PODSTAVLIAIPOPKU
+*.processcrypt
 *.GREEDYFATHER
 *.TURTLERANS*
 *.recovery*
