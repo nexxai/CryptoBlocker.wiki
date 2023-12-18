@@ -1,4 +1,6 @@
 <pre>
+*.Anilorak*
+*.0nk1udlu
 *.TeaMp0ison
 *.PANIN
 *.PODSTAVLIAIPOPKU
