@@ -1,4 +1,5 @@
 <pre>
+*.bot
 *.loqw
 *.lomx
 *.C0br4
