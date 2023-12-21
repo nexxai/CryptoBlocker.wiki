@@ -1,4 +1,5 @@
 <pre>
+*.HuiVJope
 *.loqw
 *.lomx
 *.C0br4
