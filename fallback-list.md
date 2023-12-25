@@ -1,4 +1,6 @@
 <pre>
+*.cdmx
+*.cdqw
 *.slpqne
 *.FinDom
 *.emario
