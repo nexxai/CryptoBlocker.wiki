@@ -1,4 +1,7 @@
 <pre>
+*_[ID-*_Mail-*@*].*
+*.[ID=*-Mail=*@*].*
+*.kann
 *.cdmx
 *.cdqw
 *.slpqne
