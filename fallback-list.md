@@ -1,4 +1,7 @@
 <pre>
+*.SNet
+Importante para recuperar tus archivos.txt
+Tisak_Help.txt
 *.Tisak
 *.Chocolate
 *_[ID-*_Mail-*@*].*
