@@ -1,4 +1,5 @@
 <pre>
+*.rapid3
 *.SNet
 Importante para recuperar tus archivos.txt
 Tisak_Help.txt
