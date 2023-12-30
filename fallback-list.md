@@ -1,4 +1,6 @@
 <pre>
+RECOVERY NFO.txt
+*.press
 *.tutu
 *.rapid3
 *.SNet
