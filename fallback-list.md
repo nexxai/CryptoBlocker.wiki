@@ -1,4 +1,5 @@
 <pre>
+*.tutu
 *.rapid3
 *.SNet
 Importante para recuperar tus archivos.txt
