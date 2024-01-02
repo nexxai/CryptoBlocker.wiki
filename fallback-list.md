@@ -5,7 +5,6 @@ HOW-TO-DECRYPT.txt
 FILE RECOVERY.txt
 *.cookieshelper
 *.BaN
-HOW TO DECRYPT FILES.txt
 *.Shuriken
 READ-ME-SHURKEWIN.txt
 RECOVERY NFO.txt
