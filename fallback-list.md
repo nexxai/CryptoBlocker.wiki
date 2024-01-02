@@ -1,4 +1,13 @@
 <pre>
+*.emp
+HOW-TO-DECRYPT.txt
+*.karsovrop
+FILE RECOVERY.txt
+*.cookieshelper
+*.BaN
+HOW TO DECRYPT FILES.txt
+*.Shuriken
+READ-ME-SHURKEWIN.txt
 RECOVERY NFO.txt
 *.press
 *.tutu
