@@ -1,4 +1,6 @@
 <pre>
+*.cdyu
+*.cdaz
 *.emp
 HOW-TO-DECRYPT.txt
 *.karsovrop
