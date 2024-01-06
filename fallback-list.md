@@ -1,4 +1,5 @@
 <pre>
+*.cdwe 
 *.cdyu
 *.cdaz
 *.emp
