@@ -1,4 +1,12 @@
 <pre>
+read_for_restore_file.*
+*.xrp
+*.zeussec1337
+*.Abyss
+*.mesmerised
+*.SOG
+*.jopanaxye
+*.abbt
 *.cdwe 
 *.cdyu
 *.cdaz
