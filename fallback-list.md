@@ -1,4 +1,6 @@
 <pre>
+*.Dever
+*.2700
 read_for_restore_file.*
 *.xrp
 *.zeussec1337
