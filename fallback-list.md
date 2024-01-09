@@ -1,4 +1,5 @@
 <pre>
+FILE RECOVERY_ID_*.txt
 *.Dever
 *.2700
 read_for_restore_file.*
