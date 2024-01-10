@@ -1,4 +1,5 @@
 <pre>
+*.3000usdaa
 FILE RECOVERY_ID_*.txt
 *.Dever
 *.2700
