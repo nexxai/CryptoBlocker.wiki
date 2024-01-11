@@ -1,4 +1,7 @@
 <pre>
+*.mango
+*.pings
+*.cdpo
 *.cdtt
 *.3000usdaa
 FILE RECOVERY_ID_*.txt
