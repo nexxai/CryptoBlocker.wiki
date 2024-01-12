@@ -1,4 +1,6 @@
 <pre>
+*.CoV
+*.AeR
 *.mango
 *.pings
 *.cdpo
