@@ -1,4 +1,6 @@
 <pre>
+*.lper
+*.isak
 *.CoV
 *.AeR
 *.mango
