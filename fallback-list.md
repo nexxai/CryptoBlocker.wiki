@@ -1,4 +1,5 @@
 <pre>
+*.pings_TMP
 *.lper
 *.isak
 *.CoV
