@@ -1,4 +1,5 @@
 <pre>
+*.avan
 *.pings_TMP
 *.lper
 *.isak
