@@ -1,4 +1,5 @@
 <pre>
+*.shiel 
 *.wessy
 *.avan
 *.pings_TMP
