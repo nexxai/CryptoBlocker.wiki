@@ -1,4 +1,5 @@
 <pre>
+*.Frivinho0
 *.gotmydatafast
 *.shiel 
 *.wessy
