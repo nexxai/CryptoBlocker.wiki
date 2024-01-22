@@ -2,7 +2,6 @@
 *.Frivinho*
 *.HM8
 *.backoff
-*.Frivinho0
 *.gotmydatafast
 *.shiel 
 *.wessy
