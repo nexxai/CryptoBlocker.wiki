@@ -1,4 +1,5 @@
 <pre>
+*.dedsec
 *.rdptest
 akira_readme.txt
 *.arika
