@@ -1,4 +1,5 @@
 <pre>
+*.rdptest
 akira_readme.txt
 *.arika
 *.HPF
