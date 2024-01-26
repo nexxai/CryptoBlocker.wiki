@@ -1,4 +1,6 @@
 <pre>
+*.joke
+*.cbhwkbgqd
 *.KJHEJgtkhn
 *.cdxx
 *.cdcc
