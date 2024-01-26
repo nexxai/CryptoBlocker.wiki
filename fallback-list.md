@@ -1,4 +1,6 @@
 <pre>
+*.cdxx
+*.cdcc
 *.dedsec
 *.rdptest
 akira_readme.txt
