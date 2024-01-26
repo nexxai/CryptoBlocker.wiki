@@ -1,4 +1,16 @@
 <pre>
+*[ICQ_*].*
+*.MURK
+*.banhu
+*.bbc
+*.bqux
+*.Cales
+*.Calle
+*.Calvo
+*.capital
+*.Devoe
+*.ELDAOSLA
+*.MONETA
 *.joke
 *.cbhwkbgqd
 *.KJHEJgtkhn
