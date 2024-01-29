@@ -1,4 +1,7 @@
 <pre>
+*.secles
+*.NOOSE
+*.ebaka
 *[ICQ_*].*
 *.MURK
 *.banhu
