@@ -1,4 +1,6 @@
 <pre>
+*.slime
+*.SILENTATTACK
 *.secles
 *.NOOSE
 *.ebaka
