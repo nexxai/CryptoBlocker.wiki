@@ -2,7 +2,6 @@
 *.SaherBlueEagle*
 *.*SaherBlueEagle
 *.dx31
-*.dx*
 *.slime
 *.SILENTATTACK
 *.secles
