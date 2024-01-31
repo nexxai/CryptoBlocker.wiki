@@ -1,4 +1,5 @@
 <pre>
+*.dx*
 *.slime
 *.SILENTATTACK
 *.secles
