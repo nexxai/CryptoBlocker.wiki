@@ -37,7 +37,7 @@ lockxx.recovery_data.hta
 *.HM8
 *.backoff
 *.gotmydatafast
-*.shiel 
+*.shiel
 *.wessy
 *.avan
 *.pings_TMP
@@ -61,7 +61,7 @@ read_for_restore_file.*
 *.SOG
 *.jopanaxye
 *.abbt
-*.cdwe 
+*.cdwe
 *.cdyu
 *.cdaz
 *.emp
@@ -338,7 +338,7 @@ lAeSUZDqb.README.txt
 *.Hunt2
 *.LOCK2023
 *.kizu
-*.kiqu 
+*.kiqu
 *.khronos
 *.2QZ3
 Restore-My-Files.txt
@@ -754,7 +754,7 @@ covid29-is-here.txt
 *.znto
 *.CY3
 *.upsil0n
-*.bettercallsaul 
+*.bettercallsaul
 *.d0n
 *.bpsm
 *.bpws
