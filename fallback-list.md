@@ -1,4 +1,11 @@
 <pre>
+*.owonegerpro
+*.Deadline
+ENCRYPTED!!!!*
+*.mr
+info-MIRROR.txt
+*.v1vxw
+*.nvYQb
 *.SaherBlueEagle*
 *.*SaherBlueEagle
 *.dx31
