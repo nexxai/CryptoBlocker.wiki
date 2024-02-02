@@ -1,4 +1,9 @@
 <pre>
+*.kvip
+#Restore-files.txt
+*.c77L
+*.[Decrypt*@gmail.com].*
+*.ZeroGuard
 *.owonegerpro
 *.Deadline
 ENCRYPTED!!!!*
