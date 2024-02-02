@@ -1,4 +1,5 @@
 <pre>
+*.essy
 *.kvip
 #Restore-files.txt
 *.c77L
