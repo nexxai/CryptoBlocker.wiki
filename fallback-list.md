@@ -1,4 +1,6 @@
 <pre>
+*.fastbackdata
+*.new24
 *.essy
 *.kvip
 #Restore-files.txt
