@@ -1,5 +1,5 @@
 <pre>
-.ldhy
+*.ldhy
 *.fastbackdata
 *.new24
 *.essy
