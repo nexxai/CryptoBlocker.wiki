@@ -1,4 +1,5 @@
 <pre>
+*.wing
 *.EzByZZART3XX
 *.ldhy
 *.fastbackdata
