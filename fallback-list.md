@@ -1,4 +1,5 @@
 <pre>
+*.EzByZZART3XX
 *.ldhy
 *.fastbackdata
 *.new24
