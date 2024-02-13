@@ -1,4 +1,5 @@
 <pre>
+*.lkhy
 *.backmydata
 *.z1n
 *.wing
