@@ -1,4 +1,6 @@
 <pre>
+*.backmydata
+*.z1n
 *.wing
 *.EzByZZART3XX
 *.ldhy
