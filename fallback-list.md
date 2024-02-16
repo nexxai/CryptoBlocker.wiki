@@ -1,4 +1,6 @@
 <pre>
+*.dwarf
+*.spfre
 *.2023lock
 *.lkhy
 *.backmydata
