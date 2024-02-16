@@ -1,4 +1,5 @@
 <pre>
+*.goodmorning
 *.dwarf
 *.spfre
 *.2023lock
