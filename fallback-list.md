@@ -1,4 +1,5 @@
 <pre>
+*.lkfr
 *.water
 *.SYSDF
 *.rocklee
