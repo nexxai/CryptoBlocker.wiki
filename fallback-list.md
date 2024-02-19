@@ -1,4 +1,9 @@
 <pre>
+*.water
+*.SYSDF
+*.rocklee
+*.ZENEX
+*.SWIFT
 *.goodmorning
 *.dwarf
 *.spfre
