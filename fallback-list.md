@@ -1,4 +1,5 @@
 <pre>
+*.QJI
 *.dxen
 *.lkfr
 *.water
