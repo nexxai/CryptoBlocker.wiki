@@ -1,4 +1,6 @@
 <pre>
+encry.*
+*want_to_cry*
 *.QJI
 *.dxen
 *.lkfr
