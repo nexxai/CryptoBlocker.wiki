@@ -1,7 +1,6 @@
 <pre>
 *.locked[*@*]id*
 *.*udjvu
-*.loveyouisreal
 *-Id* -mail *@*.*.*
 *.antidata
 *.beast
