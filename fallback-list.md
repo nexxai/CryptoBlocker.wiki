@@ -1,4 +1,5 @@
 <pre>
+*.locked_for_LockBit
 *.locked[*@*]id*
 *.*udjvu
 *-Id* -mail *@*.*.*
