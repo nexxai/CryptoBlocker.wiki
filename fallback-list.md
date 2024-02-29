@@ -1,4 +1,5 @@
 <pre>
+*.frea
 *.xa1Xx3AXs
 xa1Xx3AXs.README.txt
 *.ma1x0
