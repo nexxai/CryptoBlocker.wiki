@@ -1,4 +1,6 @@
 <pre>
+*.oku.txt
+*.frea
 *.ma1x0
 *.locked_for_LockBit
 *.locked[*@*]id*
