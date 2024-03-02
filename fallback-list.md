@@ -1,4 +1,5 @@
 <pre>
+*.wisz
 *.RSA-4096
 *.WoXoTo
 *.frea
