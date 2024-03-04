@@ -1,6 +1,6 @@
 <pre>
 *.Avira*
-*.payuranso*
+*.payuranson
 *.zarik*
 *@zarik*.txt
 *.TMRCRYPT0R
