@@ -1,4 +1,5 @@
 <pre>
+*.reload
 *.Avira*
 *.payuranson
 *.zarik*
