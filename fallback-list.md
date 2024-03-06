@@ -1,4 +1,6 @@
 <pre>
+*.duralock*
+*.genesis*
 *.reload
 *.Avira*
 *.payuranson
