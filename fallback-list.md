@@ -1,4 +1,5 @@
 <pre>
+*.nood
 *.duralock*
 *.genesis*
 *.reload
