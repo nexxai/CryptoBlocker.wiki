@@ -1,4 +1,5 @@
 <pre>
+*.payuransom
 *.nood
 *.duralock*
 *.genesis*
