@@ -1,4 +1,6 @@
 <pre>
+*.nacugunder
+*.kool
 *.payuransom
 *.nood
 *.duralock*
