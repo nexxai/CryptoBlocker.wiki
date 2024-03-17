@@ -1,4 +1,5 @@
 <pre>
+*.looy
 *.vook
 *.nacugunder
 *.kool
