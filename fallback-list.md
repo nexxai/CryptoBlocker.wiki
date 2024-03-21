@@ -1,4 +1,6 @@
 <pre>
+*.cursoDFIR
+*.ert
 *.locked*
 *.afire
 *.FORCE
