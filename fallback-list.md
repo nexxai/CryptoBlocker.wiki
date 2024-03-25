@@ -1,4 +1,6 @@
 <pre>
+*.napoli
+*.ELITTE*
 *.cursoDFIR
 *.ert
 *.locked*
