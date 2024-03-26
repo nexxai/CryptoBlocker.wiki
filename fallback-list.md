@@ -1,4 +1,5 @@
 <pre>
+*.hitobito
 *.napoli
 *.ELITTE*
 *.cursoDFIR
