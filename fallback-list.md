@@ -1,4 +1,5 @@
 <pre>
+*.dzen
 *.hitobito
 *.napoli
 *.ELITTE*
