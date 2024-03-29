@@ -1,4 +1,5 @@
 <pre>
+*.HUNTER
 *.dzen
 *.hitobito
 *.napoli
