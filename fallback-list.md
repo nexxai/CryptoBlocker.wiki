@@ -1,4 +1,5 @@
 <pre>
+*.kaaa
 *.uajs
 *.uazq
 *.schrodingercat
