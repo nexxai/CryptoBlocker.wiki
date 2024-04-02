@@ -1,4 +1,6 @@
 <pre>
+*.uajs
+*.uazq
 *.schrodingercat
 *.HUNTER
 *.dzen
