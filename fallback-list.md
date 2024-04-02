@@ -1,4 +1,5 @@
 <pre>
+*.schrodingercat
 *.HUNTER
 *.dzen
 *.hitobito
