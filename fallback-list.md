@@ -1,4 +1,5 @@
 <pre>
+*.unkno
 *.kaaa
 *.uajs
 *.uazq
