@@ -1,4 +1,6 @@
 <pre>
+*.rincrypt
+*.datah
 *.unkno
 *.kaaa
 *.uajs
