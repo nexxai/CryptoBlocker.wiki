@@ -1,4 +1,5 @@
 <pre>
+*.XXX555
 *.CrocodileSmile
 *.L00KUPRU
 *.rincrypt
