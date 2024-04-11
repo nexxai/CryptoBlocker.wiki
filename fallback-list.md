@@ -1,4 +1,5 @@
 <pre>
+*.$EBC
 *.attackfiles
 *.HWABAG
 *.XXX555
