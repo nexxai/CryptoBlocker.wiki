@@ -1,4 +1,13 @@
 <pre>
+*.want_to_cry
+*.ImmaLocker
+*.Sanaloc*
+*.Poraton
+*.REDCryptoApp
+*.3R9qG8i3Z
+*.[*@waifu.club]*
+*.[[*]].wis
+*.[[*]].svh
 *.{*}.beast.zip
 *.$EBC
 *.attackfiles
