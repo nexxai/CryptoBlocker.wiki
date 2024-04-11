@@ -1,4 +1,5 @@
 <pre>
+*.{*}.beast.zip
 *.$EBC
 *.attackfiles
 *.HWABAG
