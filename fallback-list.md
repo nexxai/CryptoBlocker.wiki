@@ -1,4 +1,5 @@
 <pre>
+*.attackfiles
 *.HWABAG
 *.XXX555
 *.CrocodileSmile
