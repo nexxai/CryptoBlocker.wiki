@@ -1,4 +1,5 @@
 <pre>
+*.xDec
 *.repair
 *.DumbStackz
 SOLUTION_NOTE.*
