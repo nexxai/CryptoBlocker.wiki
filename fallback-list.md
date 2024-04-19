@@ -1,4 +1,5 @@
 <pre>
+*.virus*
 *.xDec
 *.repair
 *.DumbStackz
