@@ -1,4 +1,8 @@
 <pre>
+*.hunt*
+*.duckryptor
+*.bgjs
+*.bgzq
 *.virus*
 *.xDec
 *.repair
