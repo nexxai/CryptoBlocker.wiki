@@ -1,4 +1,5 @@
 <pre>
+*.wormhole
 *.hunt*
 *.duckryptor
 *.bgjs
