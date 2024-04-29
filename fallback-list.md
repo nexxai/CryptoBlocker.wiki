@@ -1,4 +1,6 @@
 <pre>
+*.tuborg
+*.Robaj
 *.wormhole
 *.hunt*
 *.duckryptor
