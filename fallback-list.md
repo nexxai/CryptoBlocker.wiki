@@ -1,4 +1,6 @@
 <pre>
+*.SHINRA*
+*.rincrypt*
 *.tuborg
 *.Robaj
 *.wormhole
