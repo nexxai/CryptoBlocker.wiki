@@ -1,4 +1,6 @@
 <pre>
+*.qepi
+*.qehu
 *.ripa
 *.SHINRA*
 *.rincrypt*
