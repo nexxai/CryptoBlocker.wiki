@@ -1,4 +1,5 @@
 <pre>
+*.xam
 *.baaa
 *.qepi
 *.qehu
