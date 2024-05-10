@@ -1,4 +1,5 @@
 <pre>
+*.EnigmaWave
 *.qeza
 *.xam
 *.baaa
