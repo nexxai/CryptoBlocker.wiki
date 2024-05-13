@@ -1,4 +1,7 @@
 <pre>
+*.paaa
+*.vehu
+*.vepi
 *.EnigmaWave
 *.qeza
 *.xam
