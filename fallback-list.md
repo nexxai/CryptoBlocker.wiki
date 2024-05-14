@@ -1,4 +1,5 @@
 <pre>
+*.veza
 *.capibara
 *.paaa
 *.vehu
