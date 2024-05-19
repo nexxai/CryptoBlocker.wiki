@@ -1,4 +1,5 @@
 <pre>
+!HELP_SOS.hta
 *.veza
 *.capibara
 *.paaa
