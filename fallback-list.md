@@ -1,4 +1,5 @@
 <pre>
+*[*@*.*]-Id(*).*
 !HELP_SOS.hta
 *.veza
 *.capibara
