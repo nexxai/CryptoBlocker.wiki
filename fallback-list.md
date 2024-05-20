@@ -1,4 +1,8 @@
 <pre>
+*.red*
+*.EDHST
+*.OPIX
+*.lilium
 *[*@*.*]-Id(*).*
 !HELP_SOS.hta
 *.veza
