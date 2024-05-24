@@ -1,6 +1,5 @@
 <pre>
 *.SRC
-+README-WARNING+.txt
 *.red*
 *.EDHST
 *.OPIX
