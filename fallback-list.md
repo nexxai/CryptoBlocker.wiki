@@ -1,4 +1,6 @@
 <pre>
+*.nett
+*.qcrypt
 *.ZoN
 *.SRC
 *.red*
