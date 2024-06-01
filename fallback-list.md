@@ -1,4 +1,5 @@
 <pre>
+.waqa
 *.nett
 *.qcrypt
 *.ZoN
