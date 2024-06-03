@@ -1,4 +1,6 @@
 <pre>
+*.chaddad
+*.Lexus
 *.waqa
 *.nett
 *.qcrypt
