@@ -1,4 +1,5 @@
 <pre>
+*.watz
 *.PARKER
 *.eur
 *.mlock
