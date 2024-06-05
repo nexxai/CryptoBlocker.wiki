@@ -1,4 +1,5 @@
 <pre>
+*.zawod
 *.qwertzui*
 *.watz
 *.PARKER
