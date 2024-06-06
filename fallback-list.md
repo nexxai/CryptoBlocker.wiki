@@ -1,4 +1,5 @@
 <pre>
+*.orbit
 *.zawod
 *.qwertzui*
 *.watz
