@@ -1,4 +1,5 @@
 <pre>
+*.DORRA
 *.orbit
 *.zawod
 *.qwertzui*
