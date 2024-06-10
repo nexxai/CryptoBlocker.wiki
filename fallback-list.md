@@ -1,4 +1,6 @@
 <pre>
+*.FLOCKED
+*.FOG
 *.run10
 *.malwaremage
 *.snnprgd
