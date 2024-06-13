@@ -1,4 +1,7 @@
 <pre>
+*.00000001
+*.trinitylock
+*.Q1G
 *.dkq
 *.FLOCKED
 *.FOG
