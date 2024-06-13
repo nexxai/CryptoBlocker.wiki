@@ -1,4 +1,5 @@
 <pre>
+*.dkq
 *.FLOCKED
 *.FOG
 *.run10
