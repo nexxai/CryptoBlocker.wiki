@@ -1,4 +1,5 @@
 <pre>
+*.2000USD
 *.senanam
 *.destroyer
 *.wikipedia
