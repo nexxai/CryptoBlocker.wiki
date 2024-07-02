@@ -1,4 +1,5 @@
 <pre>
+*.senanam
 *.destroyer
 *.wikipedia
 *!!== ReadMe ==!!*
