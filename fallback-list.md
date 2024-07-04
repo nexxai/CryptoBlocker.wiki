@@ -1,4 +1,5 @@
 <pre>
+*.sorcery
 *.2000USD
 *.senanam
 *.destroyer
