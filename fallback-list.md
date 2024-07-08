@@ -1,4 +1,7 @@
 <pre>
+*.storm*
+*.dragonforce_encrypted
+*.DeathGrip
 *.sorcery
 *.2000USD
 *.senanam
