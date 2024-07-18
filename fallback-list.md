@@ -1,4 +1,7 @@
 <pre>
+*.qual
+*.labour
+*.ursq
 *.bpant
 *.xshell
 *.cvenc
