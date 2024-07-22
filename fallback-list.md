@@ -1,4 +1,7 @@
 <pre>
+*.GameCrypt
+*.lostinfo
+*.NetForceZ
 *.qual
 *.labour
 *.ursq
