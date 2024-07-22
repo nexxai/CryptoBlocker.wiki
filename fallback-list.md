@@ -1,5 +1,6 @@
 <pre>
 *.GameCrypt
+how_to_back_files.hta
 *.lostinfo
 *.NetForceZ
 *.qual
