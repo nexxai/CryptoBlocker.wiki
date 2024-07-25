@@ -1,5 +1,6 @@
 <pre>
 *.pomochit*
+OceanCorp.txt
 *.GameCrypt
 how_to_back_files.hta
 *.lostinfo
