@@ -1,4 +1,5 @@
 <pre>
+*.pomochit*
 *.GameCrypt
 how_to_back_files.hta
 *.lostinfo
