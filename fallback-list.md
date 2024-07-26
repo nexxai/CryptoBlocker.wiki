@@ -1,4 +1,5 @@
 <pre>
+*.phalcon
 *.Dominik
 *.Sergey
 *.Hercul
