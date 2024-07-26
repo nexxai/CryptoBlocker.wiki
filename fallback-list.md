@@ -1,4 +1,9 @@
 <pre>
+*.Dominik
+*.Sergey
+*.Hercul
+*.Elons
+*.Abram
 *.pomochit*
 OceanCorp.txt
 *.GameCrypt
