@@ -1,4 +1,7 @@
 <pre>
+cronus.txt
+*.forcelock
+*.encrypted@HorrorDeadBot
 *.phalcon
 *.Dominik
 *.Sergey
