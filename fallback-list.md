@@ -1,4 +1,5 @@
 <pre>
+*.frank
 cronus.txt
 *.forcelock
 *.encrypted@HorrorDeadBot
