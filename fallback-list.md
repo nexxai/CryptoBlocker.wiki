@@ -1,4 +1,12 @@
 <pre>
+*.zurya
+*.qclztu
+*.oymtk
+*.damhym
+*.Ahyoz1ra
+*.hmwxxc
+*.hrech
+*.hcreh
 *.G39LHE9QST
 *.nba
 *.shadowroot
