@@ -1,4 +1,13 @@
 <pre>
+*.G39LHE9QST
+*.nba
+*.shadowroot
+*CashRansomware*
+*.564ba1
+*.lockedfiles
+*.lynx
+*.[Default@firemail.de].*
+$Risen[*].Private
 $Risen_Note.txt
 $Risen_Guide.hta
 *.frank
