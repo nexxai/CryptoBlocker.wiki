@@ -1,4 +1,6 @@
 <pre>
+$Risen_Note.txt
+$Risen_Guide.hta
 *.frank
 cronus.txt
 *.forcelock
