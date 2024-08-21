@@ -1,4 +1,5 @@
 <pre>
+*.insom
 ATTENTION! ALL YOUR FILES ARE ENCRYPTED.TXT
 *.Datablack
 *.allarich
