@@ -1,4 +1,6 @@
 <pre>
+*.pwn3d
+*.raz
 *.dice
 *.insom
 ATTENTION! ALL YOUR FILES ARE ENCRYPTED.TXT
