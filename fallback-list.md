@@ -1,4 +1,5 @@
 <pre>
+*.PURGATORY
 *.pwn3d
 *.raz
 *.dice
