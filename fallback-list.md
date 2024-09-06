@@ -1,4 +1,7 @@
 <pre>
+*.XiN*
+*.-encrypted
+*.moneyistime
 *.cunt
 *.luxy
 *.Anyv
