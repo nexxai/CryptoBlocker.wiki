@@ -1,4 +1,5 @@
 <pre>
+*.colony*
 *.XiN*
 *.-encrypted
 *.moneyistime
