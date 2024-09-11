@@ -1,4 +1,5 @@
 <pre>
+*.blackZluk
 *.colony*
 *.XiN*
 *.-encrypted
