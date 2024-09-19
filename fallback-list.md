@@ -1,4 +1,5 @@
 <pre>
+*.mqpoa
 *.escovinda
 *.ior
 *.hlas
