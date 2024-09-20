@@ -1,4 +1,5 @@
 <pre>
+*.foxtrot*
 *.mqpoa
 *.escovinda
 *.ior
