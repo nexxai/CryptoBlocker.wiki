@@ -1,4 +1,6 @@
 <pre>
+*.encrypted
+*.tyson
 *.foxtrot*
 *.mqpoa
 *.escovinda
