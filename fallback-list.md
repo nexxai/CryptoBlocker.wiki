@@ -1,4 +1,6 @@
 <pre>
+*.prince
+*.secdojo
 *.tyson
 *.foxtrot*
 *.mqpoa
