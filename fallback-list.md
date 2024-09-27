@@ -1,4 +1,14 @@
 <pre>
+*.Gachimuchi
+*.Washedback
+*.likeoldboobs
+*.Horsefucker
+*.Donkeyfucker
+*.lockis
+*.MORT
+*.damerg
+*.taargo
+*.happychoose
 *.prince
 *.secdojo
 *.tyson
