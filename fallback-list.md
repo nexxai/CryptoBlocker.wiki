@@ -1,4 +1,12 @@
 <pre>
+#SHINRA-Recovery.txt
+#recovery.txt
+*.QQR
+*.leverg
+*.Datablack
+*.backupdecoder
+*.fsup
+*.TheShinra
 *.Gachimuchi
 *.Washedback
 *.likeoldboobs
