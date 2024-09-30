@@ -1,4 +1,6 @@
 <pre>
+*.db3x69
+*.shadaloo
 #SHINRA-Recovery.txt
 #recovery.txt
 *.QQR
