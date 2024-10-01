@@ -1,4 +1,8 @@
 <pre>
+*.247dennisthehitman
+*.nodeep
+*.HAHAHAIAMABULLY
+*.defi1328
 *.db3x69
 *.shadaloo
 #SHINRA-Recovery.txt
