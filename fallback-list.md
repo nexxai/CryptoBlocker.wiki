@@ -1,4 +1,6 @@
 <pre>
+*.*davidhasselhoff
+*.solution*
 *.darkeye
 *.foxfort*
 *.*dennisthehitman
