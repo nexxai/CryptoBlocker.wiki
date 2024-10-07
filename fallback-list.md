@@ -1,4 +1,5 @@
 <pre>
+*.fbi
 *.*davidhasselhoff
 *.solution*
 *.darkeye
