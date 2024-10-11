@@ -1,5 +1,4 @@
 <pre>
-*.crypted
 *.root*
 *.spider*
 *.ELONMUSKISGREEDY*
