@@ -1,4 +1,8 @@
 <pre>
+*.crypted
+*.root*
+*.spider*
+*.ELONMUSKISGREEDY*
 *.fbi
 *.*davidhasselhoff
 *.solution*
