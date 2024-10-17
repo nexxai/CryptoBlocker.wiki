@@ -1,5 +1,5 @@
 <pre>
-*.destory*
+*.destroy*
 *.darkdev
 *.root*
 *.spider*
