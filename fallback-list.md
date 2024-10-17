@@ -1,4 +1,6 @@
 <pre>
+*.destory*
+*.darkdev
 *.root*
 *.spider*
 *.ELONMUSKISGREEDY*
