@@ -1,4 +1,7 @@
 <pre>
+*.gonzofortuna
+*.*_haroldsquarepants
+*.annoy
 *.destroy*
 *.darkdev
 *.root*
