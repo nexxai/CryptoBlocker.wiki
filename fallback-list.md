@@ -1,4 +1,5 @@
 <pre>
+*.AnonymousFrance
 *.Ztax
 *.niko
 *.Sauron
