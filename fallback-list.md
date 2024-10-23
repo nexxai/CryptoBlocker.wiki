@@ -1,4 +1,5 @@
 <pre>
+*.FIOI
 *.AnonymousFrance
 *.Ztax
 *.niko
