@@ -1,4 +1,6 @@
 <pre>
+*.hawk
+*.PLBOY
 *.hvtovz
 *.yzho
 *.pzpq
