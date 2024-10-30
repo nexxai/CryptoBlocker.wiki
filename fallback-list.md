@@ -9,7 +9,7 @@
 *.Shangyou
 *.Cooseagroup
 *.NJUnju
-*.FLYTECH|
+*.FLYTECH
 *.griffi*
 *.REVRAC
 *.FIOI
