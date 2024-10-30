@@ -1,4 +1,5 @@
 <pre>
+*.Heda
 *.hawk
 *.PLBOY
 *.hvtovz
