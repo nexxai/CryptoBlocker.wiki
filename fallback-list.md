@@ -1,4 +1,5 @@
 <pre>
+*.kasper
 *.nyxe
 *.Heda
 *.hawk
