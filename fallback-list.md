@@ -1,4 +1,5 @@
 <pre>
+*.scp
 *.kasper
 *.nyxe
 *.Heda
