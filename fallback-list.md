@@ -1,4 +1,6 @@
 <pre>
+*.Arcus
+*.DARKSET
 *.scp
 *.kasper
 *.nyxe
