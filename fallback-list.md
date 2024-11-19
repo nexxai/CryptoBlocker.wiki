@@ -1,5 +1,6 @@
 <pre>
-*.p**sylikeashavel@cyberfear.com
+*.URKS*
+*.pussylikeashavel@cyberfear.com
 *._R2Cheats
 [ZipLOCK]*
 *.frag
