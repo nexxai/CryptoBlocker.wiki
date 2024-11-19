@@ -1,4 +1,6 @@
 <pre>
+*.p**sylikeashavel@cyberfear.com
+*._R2Cheats
 [ZipLOCK]*
 *.frag
 *.idhy
