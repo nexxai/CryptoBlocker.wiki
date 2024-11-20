@@ -1,4 +1,5 @@
 <pre>
+*.IZ2
 *.URKS*
 *.pussylikeashavel@cyberfear.com
 *_R2Cheats
