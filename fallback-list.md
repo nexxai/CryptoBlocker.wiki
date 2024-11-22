@@ -1,4 +1,5 @@
 <pre>
+*.SNEED
 *.IZ2
 *.URKS*
 *.pussylikeashavel@cyberfear.com
