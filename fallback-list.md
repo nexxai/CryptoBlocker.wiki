@@ -1,4 +1,5 @@
 <pre>
+*.p2thirstycat
 *.SNEED
 *.IZ2
 *.URKS*
