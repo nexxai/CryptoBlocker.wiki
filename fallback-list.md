@@ -1,4 +1,6 @@
 <pre>
+*.MOONMAN
+*.Arachna
 *.vx2
 *.kv5
 *.bl3
