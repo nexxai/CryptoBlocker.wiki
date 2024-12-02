@@ -1,4 +1,6 @@
 <pre>
+*.ViT
+*.wehavesolution*
 *.MOONMAN
 *.Arachna
 *.vx2
