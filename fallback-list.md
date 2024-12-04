@@ -1,4 +1,6 @@
 <pre>
+*.imploder
+*.MAGA
 *.ViT
 *.wehavesolution*
 *.MOONMAN
