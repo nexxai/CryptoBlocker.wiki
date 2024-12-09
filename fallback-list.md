@@ -1,5 +1,5 @@
 <pre>
-*.allcipered*
+*.allciphered*
 *.imploder
 *.MAGA
 *.ViT
