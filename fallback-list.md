@@ -1,4 +1,5 @@
 <pre>
+*.redlocker
 *.allciphered*
 *.imploder
 *.MAGA
