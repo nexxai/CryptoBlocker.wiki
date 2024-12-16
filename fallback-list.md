@@ -1,4 +1,7 @@
 <pre>
+*.luck*
+*.crynox
+*.starcat
 *.gengar
 *.XSHC
 *.OJNH
