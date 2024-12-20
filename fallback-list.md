@@ -1,4 +1,5 @@
 <pre>
+Readme-locklocklock.txt
 *.locklock*
 *.novalock
 *.luck*
