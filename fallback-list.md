@@ -1,4 +1,5 @@
 <pre>
+*.locklock*
 *.novalock
 *.luck*
 *.crynox
