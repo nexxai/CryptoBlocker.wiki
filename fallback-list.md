@@ -1,4 +1,6 @@
 <pre>
+*.MRJOKERPALFINGER*
+*.vulcan
 Readme-locklocklock.txt
 *.locklock*
 *.novalock
