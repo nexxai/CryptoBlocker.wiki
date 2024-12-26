@@ -1,4 +1,5 @@
 <pre>
+*.GURAM
 *.BUHTI
 *.tib
 *.held
