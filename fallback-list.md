@@ -1,5 +1,5 @@
 <pre>
-*.tib.BUHTI
+*.BUHTI
 *.tib
 *.held
 ezz.txt
