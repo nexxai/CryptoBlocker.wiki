@@ -1,4 +1,6 @@
 <pre>
+*.tib.BUHTI
+*.tib
 *.held
 ezz.txt
 *.MRJOKERPALFINGER*
