@@ -1,4 +1,5 @@
 <pre>
+*.kix
 *.GURAM
 *.BUHTI
 *.tib
