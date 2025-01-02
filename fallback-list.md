@@ -1,4 +1,6 @@
 <pre>
+*.rdplocker
+*.bbuild
 *.kix
 *.GURAM
 *.BUHTI
