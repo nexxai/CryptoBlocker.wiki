@@ -1,4 +1,5 @@
 <pre>
+HOW_TO_RECOVER_DATA.html
 *.rdplocker
 *.bbuild
 *.kix
