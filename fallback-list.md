@@ -1,4 +1,8 @@
 <pre>
+*.SIL
+*.redkaw
+*.datastore@cyberfear.com
+*.EncryptedData
 HOW_TO_RECOVER_DATA.html
 *.rdplocker
 *.bbuild
