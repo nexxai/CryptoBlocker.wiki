@@ -1,4 +1,7 @@
 <pre>
+*.YE1337
+YE1337_read-me.txt
+*.Contacto
 *.SIL
 *.redkaw
 *.datastore@cyberfear.com
