@@ -1,6 +1,6 @@
 <pre>
 *.YE1337
-YE1337_read-me.txt
+YE1337_read_me.txt
 *.Contacto
 *.SIL
 *.redkaw
