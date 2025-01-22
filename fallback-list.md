@@ -1,4 +1,5 @@
 <pre>
+*.Clone
 *.hyena*
 *.nnice
 *.aptlock
