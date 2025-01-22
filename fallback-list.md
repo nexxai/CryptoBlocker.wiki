@@ -1,5 +1,6 @@
 <pre>
 *.Clone
+Bpant_Help.txt
 *.hyena*
 *.nnice
 *.aptlock
