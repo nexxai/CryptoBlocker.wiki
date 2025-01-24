@@ -1,4 +1,5 @@
 <pre>
+*.EByteLocker
 *.Clone
 Bpant_Help.txt
 *.hyena*
