@@ -1,4 +1,5 @@
 <pre>
+*.innok*
 *.EByteLocker
 *.Clone
 Bpant_Help.txt
