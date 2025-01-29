@@ -1,5 +1,5 @@
 <pre>
-*.pergatory
+*.purgatory
 *.innok*
 *.EByteLocker
 *.Clone
