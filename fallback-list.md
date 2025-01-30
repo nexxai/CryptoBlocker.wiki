@@ -1,5 +1,6 @@
 <pre>
 *.purgatory
+Dark101_read_it.txt
 *.innok*
 *.EByteLocker
 *.Clone
