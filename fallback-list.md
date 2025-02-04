@@ -1,5 +1,5 @@
 <pre>
-*.lcryx
+*.lcry*
 *.V
 *.purgatory
 Dark101_read_it.txt
