@@ -1,4 +1,5 @@
 <pre>
+*.core
 *.lcry*
 *.V
 *.purgatory
