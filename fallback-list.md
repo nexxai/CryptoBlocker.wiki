@@ -1,4 +1,5 @@
 <pre>
+*.CmbLabs
 *.core
 *.lcry*
 *.V
