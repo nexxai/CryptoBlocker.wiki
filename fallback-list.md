@@ -1,5 +1,6 @@
 <pre>
 *.CmbLabs
+DECRYPT_INFO.hta
 *.core
 *.lcry*
 *.V
