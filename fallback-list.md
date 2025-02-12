@@ -1,4 +1,5 @@
 <pre>
+*.helpo*
 *.safepay
 readme_safepay.txt
 *.kwx8
