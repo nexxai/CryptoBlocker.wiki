@@ -1,4 +1,6 @@
 <pre>
+*.Xp64
+*.Contac
 Read_it_or_Death.txt
 *.helpo*
 *.safepay
