@@ -1,4 +1,5 @@
 <pre>
+Read_it_or_Death.txt
 *.helpo*
 *.safepay
 readme_safepay.txt
