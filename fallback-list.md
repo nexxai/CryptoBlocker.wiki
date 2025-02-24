@@ -1,4 +1,5 @@
 <pre>
+*.loches
 *.lucky*
 *.SCRT
 *.ETHAN
