@@ -1,4 +1,6 @@
 <pre>
+*.QQ*
+*.blackheat*
 *.loches
 *.lucky*
 *.SCRT
