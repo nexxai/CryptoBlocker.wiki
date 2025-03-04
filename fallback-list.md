@@ -1,4 +1,5 @@
 <pre>
+*.M142HIMARS
 *.QQ*
 *.blackheat*
 *.loches
