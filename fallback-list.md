@@ -1,4 +1,5 @@
 <pre>
+*.jett
 *.M142HIMARS
 *.QQ*
 *.blackheat*
