@@ -1,4 +1,7 @@
 <pre>
+*.p*zdec
+*.Louis
+*.hush
 *.jett
 *.M142HIMARS
 *.QQ*
