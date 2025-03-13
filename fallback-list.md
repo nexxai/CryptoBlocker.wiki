@@ -1,4 +1,6 @@
 <pre>
+*.tianrui
+*.endpoint
 *.p*zdec
 *.Louis
 *.hush
