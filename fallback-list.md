@@ -1,4 +1,6 @@
 <pre>
+*.GKICKG
+*.zsszyy
 *.tianrui
 *.endpoint
 *.p*zdec
