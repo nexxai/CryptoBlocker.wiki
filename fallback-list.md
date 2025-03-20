@@ -1,4 +1,5 @@
 <pre>
+*.data3
 *.GKICKG
 *.zsszyy
 *.tianrui
