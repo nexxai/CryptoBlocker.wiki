@@ -1,4 +1,5 @@
 <pre>
+*.vanhelsing
 *.chewbacca
 *.LO0KC1ZHDFI
 *.data3
