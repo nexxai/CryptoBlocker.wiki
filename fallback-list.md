@@ -1,5 +1,5 @@
 <pre>
-*.restorebackup
+*.{*}.restorebackup
 *.zombie
 *.vanlocker
 *.lczx
