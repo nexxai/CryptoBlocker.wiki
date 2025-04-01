@@ -1,4 +1,5 @@
 <pre>
+*.vanlocker
 *.lczx
 *.crypt-*
 *.zasifrovnoXTT2
