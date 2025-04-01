@@ -1,4 +1,5 @@
 <pre>
+*.zombie
 *.vanlocker
 *.lczx
 *.crypt-*
