@@ -1,4 +1,7 @@
 <pre>
+*.lczx
+*.crypt-*
+*.zasifrovnoXTT2
 *.vanhelsing
 *.chewbacca
 *.LO0KC1ZHDFI
