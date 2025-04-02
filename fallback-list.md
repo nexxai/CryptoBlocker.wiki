@@ -1,4 +1,6 @@
 <pre>
+*.Hunted*
+*.[nullhexxx@gmail.com].*
 *.{*}.restorebackup
 *.zombie
 *.vanlocker
