@@ -1,4 +1,5 @@
 <pre>
+MAXIMSRU.txt
 *.Hunted*
 *.[nullhexxx@gmail.com].*
 *.{*}.restorebackup
