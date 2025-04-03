@@ -1,4 +1,16 @@
 <pre>
+*.cv0
+*.goodgir
+*.hero77
+*.n39
+*.je3
+*.L77VTxObu
+*.chewbac
+*.boramae
+*.blackheart*
+*.Vgod
+*.pe32s
+*.fxlocker
 MAXIMSRU.txt
 *.Hunted*
 *.[nullhexxx@gmail.com].*
