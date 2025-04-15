@@ -1,4 +1,7 @@
 <pre>
+*.{*}.hudson
+*.P4R
+*.forgive
 *.jackalock
 *.darkmystic
 *.Jeffery
