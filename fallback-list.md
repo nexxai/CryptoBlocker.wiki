@@ -1,4 +1,5 @@
 <pre>
+*.qilra
 *.{*}.hudson
 *.P4R
 *.forgive
