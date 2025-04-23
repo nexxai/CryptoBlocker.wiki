@@ -1,4 +1,5 @@
 <pre>
+*.{*}.gnsyihong
 *.qilra
 *.{*}.hudson
 *.P4R
