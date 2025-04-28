@@ -1,4 +1,6 @@
 <pre>
+*.warning*
+*.crone
 *.{*}.gnsyihong
 *.qilra
 *.{*}.hudson
