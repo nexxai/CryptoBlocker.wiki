@@ -1,4 +1,6 @@
 <pre>
+*.CRFILE*
+*.PowerLocker
 *.warning*
 *.crone
 *.{*}.gnsyihong
