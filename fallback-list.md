@@ -1,4 +1,5 @@
 <pre>
+*.PLU
 *.CRFILE*
 *.PowerLocker
 *.warning*
