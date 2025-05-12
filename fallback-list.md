@@ -1,4 +1,9 @@
 <pre>
+*.ITSA
+*.RALEIGHRAD
+*.govcrypt
+*.bbq*
+*.se7en
 *.PLU
 *.CRFILE*
 *.PowerLocker
