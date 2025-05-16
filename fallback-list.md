@@ -1,4 +1,7 @@
 <pre>
+*.part2
+*.weax
+*.st4
 *.Cyb3rDrag0nz
 *.desolated
 *.aaabbbccc
