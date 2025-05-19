@@ -1,5 +1,4 @@
 <pre>
-+README-WARNING+.txt
 *.mark
 *.nspire
 *.part2
