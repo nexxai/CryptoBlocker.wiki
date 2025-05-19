@@ -1,4 +1,7 @@
 <pre>
++README-WARNING+.txt
+*.mark
+*.nspire
 *.part2
 *.weax
 *.st4
