@@ -1,4 +1,9 @@
 <pre>
+*.Celestial
+*.zen*
+{*}.redfox
+*.Midnight
+*.datarip
 *.Apex
 *.TXTME
 *.mark
