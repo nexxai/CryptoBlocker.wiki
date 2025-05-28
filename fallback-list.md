@@ -1,4 +1,5 @@
 <pre>
+*.asulo
 *.Celestial
 *.zen*
 {*}.redfox
