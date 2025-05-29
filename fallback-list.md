@@ -1,4 +1,5 @@
 <pre>
+*.SM$LE
 *.asulo
 *.Celestial
 *.zen*
