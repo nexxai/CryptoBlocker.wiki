@@ -1,4 +1,5 @@
 <pre>
+*.spark
 *.veluth
 veluth.readme.txt
 *.SM$LE
