@@ -1,4 +1,6 @@
 <pre>
+*.ololo
+RETURN_DATA.html
 *.spark
 *.veluth
 veluth.readme.txt
