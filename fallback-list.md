@@ -1,4 +1,14 @@
 <pre>
+*.dataleak1
+{*}.darkhack
+*.Puld39
+*.backups
+*.ZV*
+*.8xUsq62
+*.9062
+Pro4etiMe_Readme.txt
+{*}.helper
+
 *.ololo
 RETURN_DATA.html
 *.spark
