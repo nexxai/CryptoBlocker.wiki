@@ -8,7 +8,6 @@
 *.9062
 Pro4etiMe_Readme.txt
 {*}.helper
-
 *.ololo
 RETURN_DATA.html
 *.spark
