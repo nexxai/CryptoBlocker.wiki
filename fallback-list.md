@@ -1,4 +1,5 @@
 <pre>
+*.ameriwasted
 *.dataleak1
 {*}.darkhack
 *.Puld39
