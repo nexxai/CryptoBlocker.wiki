@@ -1,4 +1,5 @@
 <pre>
+*.SINOBI
 [*].SpiderPery
 [*].Darkness
 *.BlackFL
