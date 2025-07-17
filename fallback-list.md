@@ -1,4 +1,5 @@
 <pre>
+{*}.adventurer
 *.SINOBI
 !!Restore-My-file-Kavva.txt
 [*].SpiderPery
