@@ -1,4 +1,5 @@
 <pre>
+*.atomic
 bashred-reAdmE.txt
 *.nbl
 {*}.adventurer
