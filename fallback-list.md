@@ -1,5 +1,6 @@
 <pre>
 *.BQTLOCK
+READ_ME-NOW_2526968.txt
 *.cowa
 *.atomic
 bashred-reAdmE.txt
