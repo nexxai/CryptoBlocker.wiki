@@ -1,4 +1,5 @@
 <pre>
+*.BQTLOCK
 *.cowa
 *.atomic
 bashred-reAdmE.txt
