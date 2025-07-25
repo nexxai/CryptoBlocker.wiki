@@ -1,4 +1,5 @@
 <pre>
+*.cowa
 *.atomic
 bashred-reAdmE.txt
 *.nbl
