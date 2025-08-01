@@ -1,4 +1,5 @@
 <pre>
+{*}.nobackups
 *.bitrix
 {*}.GAGAKICK
 *.RTRUE
