@@ -1,4 +1,5 @@
 <pre>
+*.cyberhazard
 *.level
 *.restoremydata*
 *.solara
