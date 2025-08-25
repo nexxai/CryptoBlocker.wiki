@@ -1,4 +1,5 @@
 <pre>
+{*}.NeZha
 *.RDAT
 DAT_INFO.txt
 {*}.lockbeast
