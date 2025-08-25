@@ -1,4 +1,5 @@
 <pre>
+*.Charon
 {*}.NeZha
 *.RDAT
 DAT_INFO.txt
