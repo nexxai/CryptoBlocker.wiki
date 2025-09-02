@@ -1,4 +1,5 @@
 <pre>
+*.solutionwehave*
 {*}.killback
 *.Charon
 How To Restore Your Files.txt
