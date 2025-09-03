@@ -1,4 +1,6 @@
 <pre>
+*.taro
+HOW_TO_DECRYPT!!!.mht
 *.solutionwehave*
 {*}.killback
 *.Charon
