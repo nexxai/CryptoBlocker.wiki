@@ -1,4 +1,6 @@
 <pre>
+{*}.bruk
+*.EXTEN
 *.taro
 HOW_TO_DECRYPT!!!.mht
 *.solutionwehave*
