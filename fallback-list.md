@@ -1,4 +1,6 @@
 <pre>
+*.obscura
+README-OBSCURA.txt
 {*}.bruk
 *.EXTEN
 *.taro
