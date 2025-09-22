@@ -1,4 +1,5 @@
 <pre>
+README_Obscura.txt
 *.hype
 hypeRansomeware.txt
 *.HIVELOCKED
