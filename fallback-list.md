@@ -1,4 +1,6 @@
 <pre>
+*.hype
+*.HIVELOCKED
 *.Bitco1n
 *.theft
 *.obscura
