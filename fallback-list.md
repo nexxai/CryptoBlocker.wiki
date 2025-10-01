@@ -1,4 +1,8 @@
 <pre>
+*.jokdach
+!!!READ_ME!!!.txt
+*.sns*
+readme-warning.txt
 README_Obscura.txt
 *.hype
 hypeRansomeware.txt
