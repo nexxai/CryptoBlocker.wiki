@@ -1,4 +1,5 @@
 <pre>
+*.FIND*
 *.jokdach
 !!!READ_ME!!!.txt
 *.sns*
