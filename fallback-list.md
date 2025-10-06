@@ -1,4 +1,5 @@
 <pre>
+ReadMeForDecrypt.txt
 *.FIND*
 *.jokdach
 !!!READ_ME!!!.txt
