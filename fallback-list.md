@@ -1,4 +1,5 @@
 <pre>
+*.befirst*
 ReadMeForDecrypt.txt
 *.FIND*
 *.jokdach
