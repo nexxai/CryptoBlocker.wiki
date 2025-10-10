@@ -1,4 +1,6 @@
 <pre>
+*.fbin
+c0ntact.txt
 *.befirst*
 ReadMeForDecrypt.txt
 *.FIND*
