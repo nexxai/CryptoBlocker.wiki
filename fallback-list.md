@@ -1,4 +1,6 @@
 <pre>
+Fast-Instructions.txt
+*.prey*
 *.fbin
 c0ntact.txt
 *.befirst*
