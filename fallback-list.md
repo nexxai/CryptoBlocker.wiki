@@ -1,4 +1,8 @@
 <pre>
+*.#~~~
+READ_ME_NOW.txt
+*.stolen*
+*.monkey
 Fast-Instructions.txt
 *.prey*
 *.fbin
