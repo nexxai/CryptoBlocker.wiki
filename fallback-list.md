@@ -1,4 +1,7 @@
 <pre>
+*.BAGAJAI
+read_to_decrypt_files.html
+README-NOBODY.txt
 *.ransomexx
 *.egregor
 *.hellokitty
