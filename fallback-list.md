@@ -1,4 +1,6 @@
 <pre>
+*.zeo*
+READ_ME_NOW_ZAROK.txt
 *.bactor
 #HowToRecover.txt
 *.BAGAJAI
