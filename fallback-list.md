@@ -1,4 +1,5 @@
 <pre>
+*.rmg
 *.zeo*
 READ_ME_NOW_ZAROK.txt
 *.bactor
