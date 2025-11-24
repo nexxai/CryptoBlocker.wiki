@@ -1,4 +1,5 @@
 <pre>
+*.f*ckfbi
 *.hels
 hels.readme.txt
 *.rmg
