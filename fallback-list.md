@@ -1,6 +1,7 @@
 <pre>
 *.ccl
 *.BAFAIAI
+read_this_to_decrypt_files.html
 *.f*ckfbi
 READ_ME_FBI.txt
 *.hels
