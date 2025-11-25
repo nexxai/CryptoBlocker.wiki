@@ -1,5 +1,6 @@
 <pre>
 *.ccl
+RECOVER_README.txt
 *.BAFAIAI
 read_this_to_decrypt_files.html
 *.f*ckfbi
