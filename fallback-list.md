@@ -1,4 +1,6 @@
 <pre>
+*.ccl
+*.BAFAIAI
 *.f*ckfbi
 READ_ME_FBI.txt
 *.hels
