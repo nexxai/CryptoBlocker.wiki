@@ -1,4 +1,6 @@
 <pre>
+*.benzona
+RECOVERY_INFO.txt
 *.ccl
 RECOVER_README.txt
 *.BAFAIAI
