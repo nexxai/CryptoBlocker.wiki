@@ -1,4 +1,5 @@
 <pre>
+RECOVERY_INSTRUCTIONS.txt
 *.benzona
 RECOVERY_INFO.txt
 *.ccl
