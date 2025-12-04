@@ -1,4 +1,5 @@
 <pre>
+{*}.sysdoz
 RECOVERY_INSTRUCTIONS.txt
 *.benzona
 RECOVERY_INFO.txt
