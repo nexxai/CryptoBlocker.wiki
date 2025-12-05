@@ -1,4 +1,6 @@
 <pre>
+*.hyfencb
+WHAT_HAPPEN_OF_MYFILE.html
 *.{*}.sysdoz
 RECOVERY_INSTRUCTIONS.txt
 *.benzona
