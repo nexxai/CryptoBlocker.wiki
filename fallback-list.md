@@ -1,7 +1,6 @@
 <pre>
 *.EMPEROR
 *.Kron
-R3ADM3.txt
 *.hyfencb
 WHAT_HAPPEN_OF_MYFILE.html
 *.{*}.sysdoz
