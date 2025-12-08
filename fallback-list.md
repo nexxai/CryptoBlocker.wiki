@@ -1,6 +1,6 @@
 <pre>
 *.EMPEROR
-*.Kron
+*.Kron*
 *.hyfencb
 WHAT_HAPPEN_OF_MYFILE.html
 *.{*}.sysdoz
