@@ -1,4 +1,9 @@
 <pre>
+*.frenesis
+!!!_READ_THIS_!!!.txt
+XEX_README.txt
+*.devman*
+!!!README!!!.txt
 *.NOCT
 *.{*}.Cooseagroup
 *.cod
