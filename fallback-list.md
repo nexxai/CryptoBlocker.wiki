@@ -1,4 +1,6 @@
 <pre>
+*.shrt
+shrt.readme.txt
 *.frenesis
 !!!_READ_THIS_!!!.txt
 XEX_README.txt
