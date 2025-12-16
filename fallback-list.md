@@ -1,4 +1,5 @@
 <pre>
+*.pryct
 *.shrt
 shrt.readme.txt
 *.frenesis
