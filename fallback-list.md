@@ -1,4 +1,7 @@
 <pre>
+*.35RUT
+!HOW TO RESTORE!.txt
+!README!.txt
 *.pryct
 *.shrt
 shrt.readme.txt
