@@ -1,4 +1,5 @@
 <pre>
+*.asyl
 *.ripper*
 *.35RUT
 !HOW TO RESTORE!.txt
