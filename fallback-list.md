@@ -1,4 +1,5 @@
 <pre>
+#Read-for-recover.txt
 *.asyl
 *.ripper*
 *.35RUT
