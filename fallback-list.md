@@ -1,4 +1,9 @@
 <pre>
+*.happy*
+*.redgov
+!!!_DECRYPT_INFO_!!!.txt
+*.lab*
+YouCanRecoverFiles.txt
 *.clear
 CLEARWATER_README.txt
 CyberEvent-ReadMe.txt
