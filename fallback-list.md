@@ -1,4 +1,5 @@
 <pre>
+*.milkyway
 *.happy*
 *.redgov
 !!!_DECRYPT_INFO_!!!.txt
