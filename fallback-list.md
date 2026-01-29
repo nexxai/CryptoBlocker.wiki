@@ -1,6 +1,7 @@
 <pre>
 *.EMAIL=[mrunlock494@gmail.com]ID=[*].flash
 flashRansmoware.txt
+flashRansomware.txt
 READ_ME_TO_RECOVER_FILES!!!.txt
 *.tgbg
 *.purple
