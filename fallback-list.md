@@ -1,4 +1,9 @@
 <pre>
+*.EMAIL=[mrunlock494@gmail.com]ID=[*].flash
+flashRansmoware.txt
+READ_ME_TO_RECOVER_FILES!!!.txt
+*.tgbg
+*.purple
 *.milkyway
 *.happy*
 *.redgov
