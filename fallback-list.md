@@ -1,4 +1,5 @@
 <pre>
+*.sicarii
 *.EMAIL=[mrunlock494@gmail.com]ID=[*].flash
 flashRansmoware.txt
 flashRansomware.txt
