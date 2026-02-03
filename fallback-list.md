@@ -1,4 +1,5 @@
 <pre>
+*.ransoomed
 *.icanfix
 *.Venere*
 UFFIZI_README.html
