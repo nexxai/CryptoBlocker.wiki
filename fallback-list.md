@@ -1,4 +1,6 @@
 <pre>
+*.daibang
+*.cdd
 *.ransoomed
 *.icanfix
 *.Venere*
