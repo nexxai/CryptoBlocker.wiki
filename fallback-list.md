@@ -1,4 +1,6 @@
 <pre>
+*.open
+*.ndm*
 *.daibang
 *.cdd
 *.ransoomed
