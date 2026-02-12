@@ -1,4 +1,5 @@
 <pre>
+*.end*
 *.MackDev
 MackDEV_README.txt
 *.IdontCareLOck
