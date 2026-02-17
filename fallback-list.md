@@ -1,4 +1,6 @@
 <pre>
+*.BuP!w*
+BuP1wDecryptor@.txt
 *.ZETARINK*
 ZETARINK[*]-HOW-TO-DECRYPT.txt
 *.chip*
