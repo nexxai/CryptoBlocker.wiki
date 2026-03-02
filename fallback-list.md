@@ -1,4 +1,6 @@
 <pre>
+*.witch
+*.osa
 *.lsd
 LSD_README.txt
 *.run*
