@@ -1,4 +1,6 @@
 <pre>
+*.eimmigration
+WHATS_HAPPEND.txt
 *.witch
 *.osa
 *.lsd
