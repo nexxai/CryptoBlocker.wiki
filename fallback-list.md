@@ -1,4 +1,6 @@
 <pre>
+*.raptum*
+RECOVER_DATA.html
 *.eimmigration
 WHATS_HAPPEND.txt
 *.witch
