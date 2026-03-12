@@ -1,4 +1,5 @@
 <pre>
+*.zollo*
 *.raptum*
 RECOVER_DATA.html
 *.eimmigration
