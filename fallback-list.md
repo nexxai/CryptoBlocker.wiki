@@ -1,4 +1,6 @@
 <pre>
+*.RedStar
+*.[brunobiden76@gmail.com].bricks
 *.zollo*
 *.raptum*
 RECOVER_DATA.html
