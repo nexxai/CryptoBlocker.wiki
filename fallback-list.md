@@ -1,4 +1,5 @@
 <pre>
+*.uragan
 *.RedStar
 *.[brunobiden76@gmail.com].bricks
 *.zollo*
