@@ -1,4 +1,7 @@
 <pre>
+*.vect*
+!!!READ_ME!!!.txt
+*.bear*
 *.pclock*
 RECOVERY_ID.txt
 *.uragan
