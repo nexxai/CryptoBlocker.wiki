@@ -1,4 +1,5 @@
 <pre>
+*.exitium
 *.vect*
 !!!READ_ME!!!.txt
 *.bear*
