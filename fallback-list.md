@@ -1,4 +1,5 @@
 <pre>
+*.BASANAI
 *.exitium
 *.vect*
 !!!READ_ME!!!.txt
