@@ -1,5 +1,6 @@
 <pre>
 *.torbrowsertor
+READ ME PLEASE.txt
 README PLEASE.txt
 *.BASANAI
 *.exitium
