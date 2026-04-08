@@ -1,4 +1,6 @@
 <pre>
+*.NBLock
+README_NBLOCK.txt
 *.torbrowsertor
 READ ME PLEASE.txt
 README PLEASE.txt
