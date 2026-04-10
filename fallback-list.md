@@ -1,4 +1,6 @@
 <pre>
+*.KRYBIT
+RECOVER-README.txt
 *.NBLock
 README_NBLOCK.txt
 *.torbrowsertor
