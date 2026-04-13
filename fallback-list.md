@@ -1,4 +1,8 @@
 <pre>
+*.TENGU
+_README_TENGU.txt
+*.UNC
+info.txt
 *.KRYBIT
 RECOVER-README.txt
 *.NBLock
