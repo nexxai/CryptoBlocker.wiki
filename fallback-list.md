@@ -1,4 +1,5 @@
 <pre>
+*.cooked
 *.TENGU
 _README_TENGU.txt
 *.UNC
