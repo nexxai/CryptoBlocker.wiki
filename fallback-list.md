@@ -1,4 +1,6 @@
 <pre>
+*.net6
+Recovery_Instructions.txt
 *.cooked
 *.TENGU
 _README_TENGU.txt
