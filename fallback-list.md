@@ -1,4 +1,5 @@
 <pre>
+*.dominus*
 *.net6
 Recovery_Instructions.html
 *.cooked
