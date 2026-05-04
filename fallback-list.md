@@ -1,4 +1,5 @@
 <pre>
+*.rex*
 *.dominus*
 *.net6
 Recovery_Instructions.html
