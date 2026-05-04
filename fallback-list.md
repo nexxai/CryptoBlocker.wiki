@@ -1,5 +1,6 @@
 <pre>
 *.rex*
+RANSOM_NOTE.html
 *.dominus*
 *.net6
 Recovery_Instructions.html
