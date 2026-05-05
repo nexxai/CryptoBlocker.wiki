@@ -1,4 +1,6 @@
 <pre>
+*.BAVACAI
+*.BARADAI
 *.rex*
 RANSOM_NOTE.html
 *.dominus*
