@@ -1,4 +1,5 @@
 <pre>
+*.lalia
 *.BAVACAI
 *.BARADAI
 *.rex*
