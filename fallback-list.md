@@ -1,4 +1,7 @@
 <pre>
+*.vile
+VILE_README.txt
+!!!README!!!DO_NOT_DELETE.txt
 *.lalia
 *.BAVACAI
 *.BARADAI
