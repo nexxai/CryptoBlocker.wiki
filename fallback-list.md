@@ -1,4 +1,7 @@
 <pre>
+readme_locker.txt
+*.esVnyj
+*.ZWIAAW
 sicarii-wallpaper.bmp
 README_SICARII_LOCKED.txt
 !!!READ_ME_TO_RECOVER_FILES!!!.txt
