@@ -1,4 +1,6 @@
 <pre>
+*.[*].God*
+README.TXT
 readme_locker.txt
 *.esVnyj
 *.ZWIAAW
