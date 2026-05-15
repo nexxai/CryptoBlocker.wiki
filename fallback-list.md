@@ -1,4 +1,7 @@
 <pre>
+*.crypt_lock
+*.lqtoreq
+README_LQTOREG.txt
 b5yogiiy3c.dll
 *.[*].God*
 README.TXT
