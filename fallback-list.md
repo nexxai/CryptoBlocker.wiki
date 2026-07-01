@@ -1,4 +1,5 @@
 <pre>
+*.doom*
 *.prinzeugen
 *.friends*
 *.hommy
