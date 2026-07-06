@@ -1,4 +1,5 @@
 <pre>
+*.kora
 *.developer*
 *.doom*
 README_DECRYPT.txt
