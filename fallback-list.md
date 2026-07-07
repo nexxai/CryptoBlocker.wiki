@@ -1,4 +1,7 @@
 <pre>
+*.jeckel-lock
+*.orexin
+HOW_TO_RECOVER.txt
 *.kora
 *.developer*
 *.doom*
