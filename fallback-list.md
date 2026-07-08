@@ -1,4 +1,6 @@
 <pre>
+*.bl4ck
+BL4CK_SP1D3R_README.txt
 *.jeckel-lock
 *.orexin
 HOW_TO_RECOVER.txt
