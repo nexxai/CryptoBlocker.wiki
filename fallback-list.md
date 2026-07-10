@@ -1,4 +1,5 @@
 <pre>
+!.txt
 Decryptyourfilesnow.txt
 *.bl4ck
 BL4CK_SP1D3R_README.txt
