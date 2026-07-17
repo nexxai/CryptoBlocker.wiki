@@ -1,4 +1,12 @@
 <pre>
+How to Restore My Files.html
+Contact-Note.txt
+*.Sezar*
+*.Sezar7
+*.doomag
+*.SquadLocker
+SquadLocker_ReadMe.txt
+RECOVERY_SECTION.log
 !.txt
 Decryptyourfilesnow.txt
 *.bl4ck
