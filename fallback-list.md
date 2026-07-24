@@ -1,4 +1,5 @@
 <pre>
+*.fadeSEC
 *.BLWZ
 *.blacknet
 READ_ME_BLACKNET.txt
