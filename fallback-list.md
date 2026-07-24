@@ -1,4 +1,5 @@
 <pre>
+*.BLWZ
 *.blacknet
 READ_ME_BLACKNET.txt
 How to Restore My Files.html
