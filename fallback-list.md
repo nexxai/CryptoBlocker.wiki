@@ -1,4 +1,5 @@
 <pre>
+*.interserver*
 *.fadeSEC
 *.BLWZ
 *.blacknet
