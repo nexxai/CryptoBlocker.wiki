@@ -1,4 +1,8 @@
 <pre>
+*.kansas*
+KANSASGROUP.txt
+*.EMAIL=[owndecrypt@gmail.com]ID=[*].own
+own Ransomware.txt
 *.interserver*
 *.fadeSEC
 *.BLWZ
