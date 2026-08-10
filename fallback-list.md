@@ -1,4 +1,7 @@
 <pre>
+*.umbra
+README_[*].txt
+*.kreepr
 *.kansas*
 KANSASGROUP.txt
 *.EMAIL=[owndecrypt@gmail.com]ID=[*].own
