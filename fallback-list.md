@@ -1,4 +1,6 @@
 <pre>
+*helprans.com*
+*.vitek
 *.Flock
 *.montage*
 *.umbra
