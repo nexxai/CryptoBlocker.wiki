@@ -1,4 +1,5 @@
 <pre>
+*.montage*
 *.umbra
 README_[*].txt
 *.kreepr
