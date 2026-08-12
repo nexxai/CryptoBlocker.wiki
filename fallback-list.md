@@ -1,4 +1,5 @@
 <pre>
+*.Flock
 *.montage*
 *.umbra
 README_[*].txt
