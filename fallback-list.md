@@ -1,4 +1,5 @@
 <pre>
+*.majin
 *helprans.com*
 *.vitek
 *.Flock
