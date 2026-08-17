@@ -1,4 +1,6 @@
 <pre>
+*.karrytech
+*.betelgeuse*
 *.majin
 *helprans.com*
 *.vitek
