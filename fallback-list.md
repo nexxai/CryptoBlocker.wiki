@@ -1,5 +1,6 @@
 <pre>
-*.karrytech
+*.KIMO
+*.{*}.karrytech
 *.betelgeuse*
 *.majin
 *helprans.com*
