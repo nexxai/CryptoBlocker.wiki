@@ -1,5 +1,5 @@
 <pre>
-*[JackLeomp@gmail.com][*].grandeur
+*.[JackLeomp@gmail.com][*].grandeur
 *.KIMO
 *.{*}.karrytech
 *.betelgeuse*
