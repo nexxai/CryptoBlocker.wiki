@@ -1,4 +1,7 @@
 <pre>
+!!README_HMDL!!.txt
+*.aldet
+CONTACT US.TXT
 *.[JackLeomp@gmail.com][*].grandeur
 Decrypt-info.txt
 *.KIMO
