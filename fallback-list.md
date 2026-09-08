@@ -1,4 +1,6 @@
 <pre>
+*.qtox
+*.InWatch
 !!README_HMDL!!.txt
 *.aldet
 CONTACT US.TXT
