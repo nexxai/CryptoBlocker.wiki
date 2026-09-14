@@ -1,5 +1,6 @@
 <pre>
 *.facemelter
+README_DONOTREMOVE.txt
 *.regulus*
 *.qtox
 *.InWatch
