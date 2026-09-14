@@ -1,4 +1,6 @@
 <pre>
+*.facemelter
+*.regulus*
 *.qtox
 *.InWatch
 !!README_HMDL!!.txt
