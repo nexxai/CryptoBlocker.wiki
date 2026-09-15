@@ -1,6 +1,6 @@
 <pre>
 *.Sword
-SwordReadme!!*.txt
+SwordReadme!!![*].txt
 *.[vricpe@aol.com].vricpe
 RecoveryHelp.txt
 *.facemelter
