@@ -1,4 +1,6 @@
 <pre>
+*.Sword
+*.[vricpe@aol.com].vricpe
 *.facemelter
 README_DONOTREMOVE.txt
 *.regulus*
