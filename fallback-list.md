@@ -1,4 +1,5 @@
 <pre>
+*.altair*
 *.Sword
 SwordReadme!!![*].txt
 *.[vricpe@aol.com].vricpe
