@@ -1,4 +1,5 @@
 <pre>
+*.[*].[*].RIED
 *.altair*
 *.Sword
 SwordReadme!!![*].txt
