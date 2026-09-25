@@ -1,4 +1,5 @@
 <pre>
+*.qilin
 *.[*].[*].RIED
 *.altair*
 *.Sword
