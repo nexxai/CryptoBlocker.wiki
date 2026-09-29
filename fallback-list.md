@@ -1,4 +1,5 @@
 <pre>
+*.dragonforce
 *.qilin
 *.[*].[*].RIED
 *.altair*
