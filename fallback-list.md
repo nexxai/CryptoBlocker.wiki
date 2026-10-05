@@ -1,4 +1,7 @@
 <pre>
+*.zynx
+*.flyware
+RECOVERY.TXT
 *.dragonforce
 *.qilin
 *.[*].[*].RIED
