@@ -1,4 +1,5 @@
 <pre>
+*.calipso
 *.zynx
 *.flyware
 RECOVERY.TXT
