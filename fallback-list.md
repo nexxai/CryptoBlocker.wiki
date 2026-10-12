@@ -1,4 +1,5 @@
 <pre>
+*.bytebane
 *.calipso
 *.zynx
 *.flyware
