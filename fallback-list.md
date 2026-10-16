@@ -1,4 +1,7 @@
 <pre>
+*.hexsomeware
+HEXSOMEWARE_READ_ME.txt
+*.has
 *.bytebane
 *.calipso
 *.zynx
