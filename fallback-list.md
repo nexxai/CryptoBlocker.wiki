@@ -1,4 +1,6 @@
 <pre>
+*.citrus
+info_note.txt
 *.hexsomeware
 HEXSOMEWARE_READ_ME.txt
 *.has
