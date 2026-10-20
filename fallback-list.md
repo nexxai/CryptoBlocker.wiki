@@ -1,4 +1,6 @@
 <pre>
+*.coffin
+how_to_recover.coffin.txt
 *.citrus
 info_note.txt
 *.hexsomeware
