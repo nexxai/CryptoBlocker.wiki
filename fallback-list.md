@@ -1,4 +1,6 @@
 <pre>
+*.ofx
+README_ONECRYPTOR.txt
 *.coffin
 how_to_recover.coffin.txt
 *.citrus
