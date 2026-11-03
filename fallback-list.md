@@ -1,4 +1,5 @@
 <pre>
+*.obsoft
 *.ofx
 README_ONECRYPTOR.txt
 *.coffin
