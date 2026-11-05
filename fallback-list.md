@@ -1,4 +1,5 @@
 <pre>
+*.fable
 *.obsoft
 *.ofx
 README_ONECRYPTOR.txt
