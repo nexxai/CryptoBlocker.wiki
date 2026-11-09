@@ -1,4 +1,7 @@
 <pre>
+*.ULTIMATE
+README_DECRYPT_[*].txt
+README_DECRYPT_[*].html
 *.fable
 *.obsoft
 *.ofx
