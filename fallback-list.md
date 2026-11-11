@@ -1,4 +1,6 @@
 <pre>
+*.fraud
+READ_ME_FRAUD.txt
 *.ULTIMATE
 README_DECRYPT_[*].txt
 README_DECRYPT_[*].html
