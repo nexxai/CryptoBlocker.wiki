@@ -1,4 +1,6 @@
 <pre>
+*.black_lotus
+how2recover.txt
 *.fraud
 READ_ME_FRAUD.txt
 *.ULTIMATE
