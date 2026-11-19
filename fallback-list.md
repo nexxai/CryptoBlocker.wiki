@@ -1,4 +1,6 @@
 <pre>
+*.AOQIN
+HELP-SUPPORT.txt
 *.black_lotus
 how2recover.txt
 *.fraud
