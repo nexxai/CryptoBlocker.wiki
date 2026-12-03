@@ -1,4 +1,10 @@
 <pre>
+*.inc
+*.n0n
+n0n_READ_ME.txt
+.umc16h
+README-GENTELMEN.txt
+readme gentleman.txt
 *.AOQIN
 HELP-SUPPORT.txt
 *.black_lotus
