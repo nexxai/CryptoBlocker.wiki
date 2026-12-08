@@ -1,4 +1,7 @@
 <pre>
+*.skat*
+RANSOM_NOTE.html
+*.gorgona
 *.inc
 *.n0n
 n0n_READ_ME.txt
