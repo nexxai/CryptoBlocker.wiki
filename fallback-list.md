@@ -1,6 +1,5 @@
 <pre>
 *.skat*
-RANSOM_NOTE.html
 *.gorgona
 *.inc
 *.n0n
