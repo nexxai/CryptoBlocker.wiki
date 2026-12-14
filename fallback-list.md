@@ -1,6 +1,5 @@
 <pre>
 *.[*].[bineszombie@outlook.com].bines
-+README-WARNING+.txt
 *.skat*
 *.gorgona
 *.inc
