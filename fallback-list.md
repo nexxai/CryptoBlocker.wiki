@@ -1,4 +1,5 @@
 <pre>
+*.DUST
 *.SOL*
 *.[*].[bineszombie@outlook.com].bines
 *.skat*
