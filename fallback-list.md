@@ -1,4 +1,7 @@
 <pre>
+*.forest*
+*.sickario
+*.Ze*
 *.DUST
 *.SOL*
 *.[*].[bineszombie@outlook.com].bines
