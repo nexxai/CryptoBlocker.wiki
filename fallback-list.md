@@ -1,4 +1,6 @@
 <pre>
+*.venice
+READ_ME_TO_RECOVER.txt
 *.forest*
 *.sickario
 *.Ze*
